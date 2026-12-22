@@ -1,0 +1,27 @@
+{
+  "name": "ChatGPT picks",
+  "description": "The same buying question, asked 13 times, for four companies it never named.",
+  "colors": {
+    "primary": "#0F766E"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Report",
+        "pages": [
+          "index",
+          "all"
+        ]
+      },
+      {
+        "group": "Every answer",
+        "pages": [
+          "emergent",
+          "slash",
+          "campfire",
+          "corgi"
+        ]
+      }
+    ]
+  }
+}
