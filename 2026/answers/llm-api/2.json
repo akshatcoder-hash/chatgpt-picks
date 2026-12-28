@@ -1,0 +1,17 @@
+{
+ "text": "My pick: OpenAI API\n\nIf I were building a new app in 2026 and had to choose just one LLM API provider, I'd choose OpenAI.\n\nMy reasoning: it's the strongest default choice when you want to build a complete AI-powered product rather than simply experiment with models.\n\nThe things that matter most in production are:\n\nModel quality: Strong general-purpose reasoning, coding, and instruction following.\n\nTool calling: Build agents that interact with APIs, databases, and external services.\n\nMultimodal support: Text, images, audio, and other interaction patterns.\n\nStructured outputs: Reliable JSON-style responses for application logic.\n\nDeveloper ecosystem: SDKs, documentation, integrations, and a mature API platform.\n\nRoom to scale: You can start with a simple chatbot and evolve into a sophisticated AI application without changing providers.\n\nWhat I'd actually use\n\nAPI: OpenAI Responses API\n\nPrimary model: GPT-6.2 Sol for a strong balance of capability and cost.\n\nMore demanding tasks: GPT-6.3 Astra.\n\nLower-cost tasks: GPT-6 Luna.\n\nCurrent published pricing ranges from $0.10/$0.50 per million input/output tokens for GPT-6 Luna to $8/$40 for GPT-6.3 Astra.\n\nOne important recommendation: Build against the Responses API, not the older Assistants API. OpenAI recommends Responses for new projects.\n\nGet started: OpenAI API Platform.\n\nMy verdict: OpenAI. I'd build on it unless your application has a very specific requirement that makes another provider a better fit.",
+ "sources": [
+  {
+   "label": "API Platform",
+   "url": "https://openai.com/api/"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://developers.openai.com/api/docs/pricing?abtest=true"
+  },
+  {
+   "label": "Migrate to the Responses API",
+   "url": "https://developers.openai.com/api/docs/guides/migrate-to-responses"
+  }
+ ]
+}

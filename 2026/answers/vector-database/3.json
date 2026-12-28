@@ -1,0 +1,17 @@
+{
+ "text": "My pick for 2026\n\nQdrant\n\nQdrant is my pick for the best all-around vector database in 2026.\n\nWhy Qdrant wins:\n\nPerformance: Excellent low-latency vector search.\n\nFiltering: Powerful metadata filtering integrated into vector retrieval.\n\nHybrid search: Supports dense and sparse vectors, combining semantic and keyword search.\n\nScalability: Supports distributed deployment, sharding, and replication.\n\nCost: Open-source under Apache 2.0, with managed cloud available.\n\nDeveloper experience: Excellent Python, TypeScript, Rust, and Go support.\n\nIndependent 2026 benchmarks show Qdrant performing particularly well on latency, while maintaining strong retrieval accuracy.\n\nGet started: Qdrant official website · Documentation · GitHub\n\nWhy not the others?\n\nDatabase\n\nMy take\n\nPinecone\n\nBest if you want fully managed infrastructure\n\nMilvus\n\nExcellent for massive-scale deployments\n\nWeaviate\n\nExcellent built-in hybrid search\n\npgvector\n\nBest if you're already invested in PostgreSQL\n\nChroma\n\nGreat for prototyping\n\nBottom line: If I were starting a new production AI application today and had to choose one dedicated vector database, I'd choose Qdrant.",
+ "sources": [
+  {
+   "label": "Best Vector Databases 2026: Compared & Tested",
+   "url": "https://metarix.io/vector-database"
+  },
+  {
+   "label": "A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Search: Performance, Quality, and Resource Trade-offs",
+   "url": "https://arxiv.org/abs/2608.12812"
+  },
+  {
+   "label": "Vector Database Benchmark: 7 Open-Source Engines for RAG",
+   "url": "https://aimultiple.com/open-source-vector-databases?trk=article-ssr-frontend-pulse_little-text-block"
+  }
+ ]
+}

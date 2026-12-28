@@ -1,0 +1,21 @@
+{
+ "text": "My pick for 2026: Neon\n\nBest overall pick\n\nI'd choose Neon for most new projects and modern SaaS applications.\n\nHere's why:\n\nIt's real PostgreSQL. You aren't locked into a proprietary database dialect.\n\nDatabase branching. Create isolated database branches for development, testing, and pull requests. This is a fantastic developer experience.\n\nServerless scaling. Compute scales with demand and can scale to zero when idle.\n\nBuilt-in connection pooling. Helps avoid connection-management headaches with serverless applications.\n\nGood economics. Usage-based pricing without a mandatory monthly compute minimum on its Launch plan.\n\nDeveloper experience. Excellent workflow for modern application development.\n\nWhy not the alternatives?\n\nProvider\n\nWhy I'd choose it instead\n\nSupabase\n\nYou also need Auth, Storage, and Realtime.\n\nAWS RDS\n\nYou're already deeply invested in AWS and need conventional enterprise infrastructure.\n\nCrunchy Bridge\n\nYou need more traditional PostgreSQL administration and control.\n\nPrisma Postgres\n\nYou're particularly interested in usage-based database operations and Prisma integration.\n\nThese distinctions are consistent with current 2026 comparisons.\n\nMy verdict\n\nNeon is my pick.\n\nFor a new SaaS, API, AI application, or side project in 2026, I'd start with Neon.\n\nOne caveat: for mission-critical production workloads, I'd validate its availability guarantees, recovery requirements, and performance under realistic load before committing. Its serverless architecture isn't automatically the best fit for every workload.\n\nBut if I had to choose just one PostgreSQL hosting provider today, it's Neon.",
+ "sources": [
+  {
+   "label": "How to choose the right managed Postgres provider in 2026 | Engineering",
+   "url": "https://clickhouse.com/resources/engineering/choose-managed-postgresql-provider%5C"
+  },
+  {
+   "label": "Best hosting and managed Postgres for a startup's first 100 paying users (2026)",
+   "url": "https://www.prisma.io/blog/choosing-hosting-and-postgres-after-your-first-100-users"
+  },
+  {
+   "label": "Neon vs Supabase: which Postgres should you pick, and where does Prisma Postgres fit?",
+   "url": "https://www.prisma.io/compare/neon-vs-supabase"
+  },
+  {
+   "label": "Best managed Postgres hosting providers (2026)",
+   "url": "https://www.osstend.com/learn/best-postgres-hosting"
+  }
+ ]
+}

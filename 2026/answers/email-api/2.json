@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: Resend\n\nBest overall\n\nI'd choose Resend for a new application in 2026.\n\nIts biggest advantage is the combination of a clean developer experience, straightforward API, modern SDKs, and reliable transactional email infrastructure.\n\nWhy Resend?\n\nDeveloper experience: Excellent REST API, SDKs, documentation, and React Email integration.\n\nPricing: Free for 3,000 emails/month; Pro starts at $20/month for 50,000.\n\nModern tooling: Templates, webhooks, inbound email, and delivery tracking.\n\nEasy integration: Particularly attractive for TypeScript, Node.js, and Next.js applications.\n\nWhen I'd choose something else\n\nThe main competitor worth considering is Postmark. It has a particularly strong focus on transactional deliverability and separates transactional and broadcast traffic using Message Streams.\n\nPricing\n\nProvider\n\nPricing / starting point\n\nResend\n\nFree / $20 for 50K\n\nPostmark\n\n$15 for 10K\n\nAmazon SES\n\nFrom $0.10–$0.16 per 1K\n\nFinal verdict: I'd use Resend for a new SaaS, web app, or API-driven product. It's the best overall balance of developer experience, features, and cost.\n\nGet started: Resend · Pricing · Documentation.\n\nOne caveat: configure SPF, DKIM, and DMARC properly, and monitor bounce rates. Your domain reputation matters just as much as your email API.",
+ "sources": [
+  {
+   "label": "Pricing",
+   "url": "https://www.resend.com/pricing?product=transactional"
+  },
+  {
+   "label": "Best Transactional Email APIs for Developers (2026)",
+   "url": "https://chargezen.com/blog/best-transactional-email-apis-for-developers"
+  },
+  {
+   "label": "Transactional email API benchmark 2026: SendGrid, Resend, Postmark, Mailgun and more",
+   "url": "https://www.apibenchmarks.com/blog/transactional-email-api-benchmark-2026"
+  },
+  {
+   "label": "Best Transactional Email APIs 2026: 8 Compared",
+   "url": "https://www.devdecide.com/blogs/best-transactional-email-api"
+  },
+  {
+   "label": "Postmark vs Resend: Email Provider Comparison (2026)",
+   "url": "https://www.courier.com/integrations/compare/postmark-vs-resend"
+  }
+ ]
+}

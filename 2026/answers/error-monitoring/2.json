@@ -1,0 +1,13 @@
+{
+ "text": "My 2026 pick: Sentry\n\nSentry\n\nI'd choose Sentry for most software teams in 2026.\n\nWhy:\n\nExcellent error tracking: Automatically groups duplicate errors into actionable issues.\n\nPowerful debugging: Stack traces, source maps, breadcrumbs, and request context.\n\nRelease tracking: Identify which deployment introduced a bug.\n\nPerformance monitoring: Errors, tracing, and performance insights together.\n\nSession replay: See what users were doing before something broke.\n\nBroad support: JavaScript, React, Next.js, Python, Node.js, mobile, and more.\n\nPricing:\n\nFree Developer plan.\n\nTeam: $29/month listed price.\n\nScales with usage.\n\nWebsite: sentry.io\n\nMy reasoning: Datadog is arguably better for enterprise-wide observability, but Sentry is the better dedicated error-monitoring choice.\n\nFinal answer: Sentry. I wouldn't overthink it.",
+ "sources": [
+  {
+   "label": "Pricing",
+   "url": "https://sentry.io/pricing/?sid=053415dd-db1f-4a9b-8900-5e697b27c23d"
+  },
+  {
+   "label": "8 Best Error Tracking Tools for Developers in 2026",
+   "url": "https://newrelic.com/blog/observability/error-tracking-tools"
+  }
+ ]
+}

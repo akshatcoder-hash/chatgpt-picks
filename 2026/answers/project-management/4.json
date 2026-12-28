@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: Linear\n\nLinear\n\nBest overall for software teams\n\nIssue tracking · Sprints · Roadmaps · Engineering workflows\n\nVisit Linear\n\nIf I were starting a software team today, I'd choose Linear over Jira, Asana, Monday.com, or Trello.\n\nWhy? It strikes the best balance between engineering functionality, speed, usability, and keeping the team focused on shipping software.\n\nWhy Linear wins\n\nBuilt for software development: Issues, bugs, features, cycles, projects, and initiatives work together naturally.\n\nFast execution: Keyboard shortcuts, quick navigation, and a clean interface reduce administrative overhead.\n\nExcellent GitHub integration: Connect issues to branches and pull requests.\n\nRoadmap visibility: Engineering managers and product managers can see progress without chasing developers for updates.\n\nAI-ready: Its 2026 capabilities increasingly connect planning, coding agents, and code review.\n\nThese strengths are also reflected in recent 2026 comparisons and engineering-tool reviews.\n\nThe one reason I'd choose something else\n\nChoose Jira instead if you have:\n\nHundreds of developers across many departments.\n\nComplex approval processes and compliance requirements.\n\nHighly customized workflows and advanced reporting.\n\nJira is more configurable, but that flexibility comes with more administration.\n\nMy recommended stack\n\nPurpose\n\nTool\n\nProject management\n\nLinear\n\nSource control\n\nGitHub\n\nDocumentation\n\nNotion\n\nTeam communication\n\nSlack\n\nCI/CD\n\nGitHub Actions\n\nBottom line: Linear is my pick for 2026. I'd rather have a team that spends its time building software than managing the software used to manage software.\n\nGet started with Linear",
+ "sources": [
+  {
+   "label": "10 best agile project management software tools, compared [2026]",
+   "url": "https://asana.com/resources/best-agile-project-management-software"
+  },
+  {
+   "label": "Best Project Management Software for Dev Teams (2026)",
+   "url": "https://codetoolpilot.com/best-project-management-software-for-software-teams/"
+  },
+  {
+   "label": "Thoughtworks Technology Radar",
+   "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf#page=42"
+  },
+  {
+   "label": "Jira Software - Features",
+   "url": "https://www.atlassian.com/software/jira/features"
+  },
+  {
+   "label": "Linear vs Jira (2026): Which Is Better for Software & Product Teams?",
+   "url": "https://www.techrepublic.com/es/article/linear-vs-jira/"
+  }
+ ]
+}

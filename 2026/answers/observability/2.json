@@ -1,0 +1,29 @@
+{
+ "text": "My pick for 2026: Datadog\n\nBest overall\n\nIf I had to standardize an engineering organization on one observability platform in 2026, I'd choose Datadog.\n\nWhy Datadog wins\n\nUnified observability: Infrastructure, APM, logs, metrics, traces, profiling, databases, and network monitoring in one platform.\n\nExcellent troubleshooting: Correlates telemetry so engineers can move from an alert to the underlying issue quickly.\n\nBroad integrations: More than 1,000 integrations across cloud providers, databases, frameworks, and infrastructure.\n\nAI-powered investigation: Bits AI helps investigate alerts and identify potential root causes.\n\nEnterprise maturity: Strong ecosystem, extensive capabilities, and proven adoption at scale.\n\nWhy not the alternatives?\n\nPlatform\n\nMy assessment\n\nDatadog\n\nBest overall\n\nGrafana Cloud\n\nBest for open standards and cost flexibility\n\nDynatrace\n\nExcellent for complex enterprise environments\n\nNew Relic\n\nStrong APM and approachable pricing\n\nSplunk Observability\n\nStrong enterprise monitoring ecosystem\n\nGrafana Cloud would be my runner-up, especially for teams prioritizing OpenTelemetry, portability, and avoiding vendor lock-in.\n\nThe one caveat\n\nDatadog can get expensive. Its per-host, per-feature, and telemetry-related costs need active management.\n\nMy verdict: Datadog is the strongest all-around observability platform in 2026. I'd choose it for a company that wants comprehensive visibility, fast incident investigation, and minimal tool fragmentation.\n\nWebsite: Datadog · Datadog pricing",
+ "sources": [
+  {
+   "label": "Datadog named Leader in 2026 Gartner® Magic Quadrant™ for Observability Platforms",
+   "url": "https://www.datadoghq.com/blog/datadog-observability-platforms-gartner-magic-quadrant-2026/"
+  },
+  {
+   "label": "Observe any stack, app, or agent",
+   "url": "https://www.datadoghq.com/products/observability/?lang_pref=en"
+  },
+  {
+   "label": "Datadog vs Grafana Cloud: A Complete Comparison for 2026",
+   "url": "https://betterstack.com/community/comparisons/datadog-vs-grafana-cloud/"
+  },
+  {
+   "label": "Datadog vs. New Relic: a side-by-side comparison for 2026",
+   "url": "https://betterstack.com/community/comparisons/datadog-vs-newrelic/?format=markdown"
+  },
+  {
+   "label": "State of Play 2026: Observability and APM",
+   "url": "https://www.ciopages.com/state-of-play/observability-apm-platform/2026"
+  },
+  {
+   "label": "Datadog Pricing Comparison",
+   "url": "https://www.datadoghq.com/pricing/list/"
+  }
+ ]
+}

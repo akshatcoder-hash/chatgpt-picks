@@ -1,0 +1,17 @@
+{
+ "text": "My pick: Stripe\n\nStripe\n\nBest overall for startups\n\nMy recommendation for 2026\n\nWebsite: stripe.com\n\nIf I were building a startup today and had to choose just one payments API, I'd choose Stripe.\n\nThe biggest reason: it lets a startup move quickly without having to rebuild its payments infrastructure as it grows.\n\nWhy Stripe wins\n\nDeveloper experience: Excellent API documentation, SDKs, webhooks, test environments, and predictable integration patterns.\n\nOne ecosystem: Payments, subscriptions, invoicing, fraud prevention, and marketplace payouts.\n\nScales with your business: Start with hosted checkout and move to a fully customized payment experience later.\n\nTransparent starting price: US domestic cards cost 2.9% + $0.30 per successful transaction under standard pricing.\n\nGlobal expansion: Broad international payment-method and currency support.\n\nWhat I'd build with\n\nStartup requirement\n\nStripe product\n\nAccept payments\n\nStripe Payments\n\nCheckout UI\n\nStripe Checkout\n\nSubscriptions\n\nStripe Billing\n\nMarketplace payouts\n\nStripe Connect\n\nFraud prevention\n\nStripe Radar\n\nWhen I wouldn't pick Stripe\n\nPaddle: If you're a SaaS company that wants a merchant-of-record model to handle indirect tax obligations.\n\nAdyen: If you're already processing substantial international volume and need enterprise-level payment economics.\n\nBraintree: If native PayPal acceptance is central to your business.\n\nFinal verdict\n\nWinner: Stripe\n\nI'd use Stripe as the primary payments infrastructure for a new startup in 2026. It's the strongest default combination of developer experience, flexibility, ecosystem, and time to market.\n\nOne important caveat: If you're building a SaaS, marketplace, fintech, or physical-commerce business, the optimal architecture can differ.\n\nBut without knowing anything else about the business, my pick is Stripe.",
+ "sources": [
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments"
+  },
+  {
+   "label": "Best Payment APIs in 2026: Beyond Stripe",
+   "url": "https://apiscout.dev/guides/best-payment-apis-2026"
+  },
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments/pricing"
+  }
+ ]
+}

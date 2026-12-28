@@ -1,0 +1,13 @@
+{
+ "text": "My pick: Clerk\n\nFor a new web app in 2026, I'd choose Clerk.\n\nMy reasoning: it gives you the best overall balance of developer experience, polished authentication UI, flexibility, and time-to-market.\n\nYou get:\n\nAuthentication out of the box: Email/password, social login, passkeys, MFA, and SSO.\n\nPrebuilt UI: Sign-in, sign-up, user profiles, and account management.\n\nDeveloper experience: Excellent React and Next.js integration.\n\nUser management: Organizations, invitations, roles, and permissions.\n\nLess infrastructure: You don't have to build and maintain your own authentication system.\n\nGood pricing: A generous free tier, with paid production features starting around $25/month.\n\nB2B-ready: Built-in organizations, memberships, invitations, and role management.\n\nOfficial links: Clerk · Pricing · Documentation\n\nWhen I'd choose something else\n\nSupabase Auth if your app is already built around Supabase.\n\nAuth0 if you have complex enterprise identity requirements.\n\nBetter Auth if owning the authentication infrastructure and keeping everything in your TypeScript codebase is important.\n\nBottom line: Start with Clerk. Unless you have an unusual infrastructure or compliance requirement, I'd use it for a new SaaS or modern web application in 2026.",
+ "sources": [
+  {
+   "label": "Clerk | Auth and User Management for Humans and Agents",
+   "url": "https://clerk.com/"
+  },
+  {
+   "label": "New plans, more value",
+   "url": "https://clerk.com/changelog/2026-02-05-new-plans-more-value"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "text": "Clerk\n\nMy 2026 pick\n\nBest overall for a modern web app\n\nWhy Clerk:\n\nDeveloper experience: Excellent SDKs, documentation, and React/Next.js integration.\n\nReady-made UI: Beautiful sign-in, sign-up, profile, and account management components.\n\nUser management: Organizations, invitations, roles, and multi-tenant support.\n\nSecurity: MFA, passkeys, session management, and enterprise SSO.\n\nPricing: 50,000 monthly retained users free per application; Pro starts at $25/month ($20/month annually).\n\nWhy not the others?\n\nAuth0: Better for complex enterprise identity requirements, but more involved.\n\nSupabase Auth: Great if you're already deeply invested in Supabase.\n\nWorkOS AuthKit: Excellent for B2B SaaS and enterprise authentication, with a generous free tier.\n\nMy recommendation\n\nI'd use Clerk for a new SaaS or consumer web app in 2026.\n\nI'd rather spend engineering time building the actual product than implementing authentication, user management, and account settings.\n\nGet started: Clerk website · Pricing · Documentation\n\nOne caveat: enforce authorization on the server, not just through frontend components. Clerk authenticates users; your application still needs to enforce what they're allowed to do.",
+ "sources": [
+  {
+   "label": "Clerk | Auth and User Management for Humans and Agents",
+   "url": "https://clerk.com/home"
+  },
+  {
+   "label": "New plans, more value",
+   "url": "https://clerk.com/changelog/2026-02-05-new-plans-more-value"
+  },
+  {
+   "label": "AuthKit",
+   "url": "https://workos.com/authkit?shad=1"
+  },
+  {
+   "label": "Best authentication providers for Next.js in 2026",
+   "url": "https://supabase.com/kb/guides/best-nextjs-authentication-providers"
+  }
+ ]
+}

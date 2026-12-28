@@ -1,0 +1,17 @@
+{
+ "text": "My pick: Clerk\n\nFor a new web app in 2026, I'd choose Clerk.\n\nIt's my default recommendation for most modern web applications, particularly those built with Next.js, React, or TypeScript.\n\nThe reason: Clerk gives you a complete authentication experience without making you build and maintain identity infrastructure yourself.\n\nWhy Clerk\n\nExcellent developer experience: Prebuilt sign-up, sign-in, profile, and account-management UI.\n\nGreat framework support: First-class Next.js and React SDKs.\n\nOrganizations: Built-in teams, invitations, memberships, roles, and permissions.\n\nSecurity: Managed sessions, MFA, OAuth, and passkeys.\n\nCustomization: Use their components or build your own UI.\n\nPricing: Free tier includes up to 50,000 monthly retained users per application. Pro starts at $25/month.\n\nWhen I'd choose something else\n\nI'd only change my recommendation if:\n\nYou need extensive enterprise identity integrations: consider Auth0.\n\nYou want open-source auth infrastructure and maximum control: consider Better Auth.\n\nGet started\n\nClerk — Official website\n\nNext.js quickstart\n\nClerk pricing\n\nBottom line: I'd use Clerk for a new SaaS or consumer web app in 2026. I'd rather spend my engineering time building the product than rebuilding authentication.",
+ "sources": [
+  {
+   "label": "Pricing — Free Up to 50K Users",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "label": "Sign-up and sign-in options - Authentication strategies",
+   "url": "https://clerk.com/docs/guides/configure/auth-strategies/sign-up-sign-in-options"
+  },
+  {
+   "label": "Clerk Next.js SDK - SDK Reference",
+   "url": "https://clerk.com/docs/reference/nextjs/overview"
+  }
+ ]
+}

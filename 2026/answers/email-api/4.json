@@ -1,0 +1,21 @@
+{
+ "text": "My pick for 2026: Postmark\n\nBest overall choice\n\nI'd choose Postmark for a production application where transactional email actually matters.\n\nMy reasoning: transactional email is infrastructure, not just an API integration. Deliverability, reputation management, reliability, and debugging matter more than having the fanciest SDK.\n\nWhy Postmark\n\nDeliverability-first: Strong reputation for transactional inbox placement.\n\nSeparate message streams: Keeps password resets, verification codes, and receipts separate from promotional email.\n\nExcellent debugging: Message history, bounce details, delivery events, and analytics.\n\nDeveloper-friendly: REST API, SMTP, official SDKs, templates, and webhooks.\n\nStraightforward pricing: $15/month for 10,000 emails, with a 100-email/month free tier.\n\nWhy not the others?\n\nProvider\n\nMy take\n\nResend\n\nBest developer experience\n\nSendGrid\n\nBest broad enterprise ecosystem\n\nAmazon SES\n\nBest infrastructure economics at scale\n\nPostmark\n\nBest choice for dedicated transactional email\n\nA November 2026 benchmark actually puts SendGrid first overall and Resend a very close second, but those scores don't measure inbox placement directly.\n\nMy verdict: I'd put Postmark behind password resets, magic links, account verification, invoices, receipts, and critical application notifications.\n\nGet started: Postmark.\n\nIf I were building a SaaS today, this is what I'd choose.",
+ "sources": [
+  {
+   "label": "Postmark Pricing and Free Trial",
+   "url": "https://postmarkapp.com/pricing"
+  },
+  {
+   "label": "Postmark vs. Resend: a detailed comparison for 2026",
+   "url": "https://postmarkapp.com/compare/resend-alternative"
+  },
+  {
+   "label": "Transactional email API benchmark 2026: SendGrid, Resend, Postmark, Mailgun and more",
+   "url": "https://www.apibenchmarks.com/blog/transactional-email-api-benchmark-2026"
+  },
+  {
+   "label": "Postmark vs Resend: Email Provider Comparison (2026)",
+   "url": "https://www.courier.com/integrations/compare/postmark-vs-resend"
+  }
+ ]
+}

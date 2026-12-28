@@ -1,0 +1,17 @@
+{
+ "text": "My pick for 2026: Neon\n\nBest overall pick\n\nI'd choose Neon for a new application in 2026.\n\nIt offers the best overall combination of PostgreSQL compatibility, developer experience, scalability, and modern development workflows.\n\nWhy Neon?\n\nReal PostgreSQL: Not a proprietary database pretending to be Postgres.\n\nDatabase branching: Create isolated database branches for development, testing, and preview deployments.\n\nServerless compute: Compute can scale down when idle, helping control costs.\n\nAutoscaling: Scale compute as workloads grow.\n\nConnection pooling: Useful for serverless applications with lots of short-lived connections.\n\nPoint-in-time recovery: Restore database state after mistakes.\n\nThese capabilities make it particularly attractive for modern SaaS products and application backends.\n\nThe main trade-off\n\nNeon wouldn't be my first choice if you need a traditional always-on database with tightly controlled infrastructure and enterprise operational requirements. In that case, I'd evaluate AWS RDS or Crunchy Bridge.\n\nBut for most new products, startups, and SaaS applications, I'd start with Neon.\n\nBottom line: Neon is my single pick. I'd build on it rather than spend time debating hosting providers.",
+ "sources": [
+  {
+   "label": "Best hosting and managed Postgres for a startup's first 100 paying users (2026)",
+   "url": "https://www.prisma.io/blog/choosing-hosting-and-postgres-after-your-first-100-users"
+  },
+  {
+   "label": "How to choose the right managed Postgres provider in 2026 | Engineering",
+   "url": "https://clickhouse.com/resources/engineering/choose-managed-postgresql-provider%5C"
+  },
+  {
+   "label": "What does a small production app need from Postgres?",
+   "url": "https://www.prisma.io/postgres/small-production-app-postgres"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "text": "My pick for 2026: Stripe\n\nStripe\n\nBest overall for startups\n\nBest balance of developer experience, scalability, global reach, and ecosystem.\n\nStripe official website\n\nIf I were launching a startup in 2026 and had to choose one payments API, I'd choose Stripe.\n\nWhy:\n\nExcellent developer experience: Clean APIs, comprehensive documentation, SDKs, and webhooks.\n\nFast time to market: Checkout, subscriptions, invoicing, payment links, and saved payment methods.\n\nScales with the business: Supports everything from an MVP to complex payment infrastructure.\n\nStrong ecosystem: Stripe Connect for marketplaces, Billing for recurring revenue, and Radar for fraud prevention.\n\nGlobal infrastructure: Supports multiple currencies and payment methods.\n\nWhen I'd choose something else\n\nStartup type\n\nAlternative\n\nSaaS / subscriptions\n\nStripe\n\nMarketplace\n\nStripe Connect\n\nDigital products with tax handled for you\n\nPaddle\n\nEnterprise, high transaction volume\n\nAdyen\n\nPhysical retail + online\n\nSquare\n\nThe biggest caveat: Stripe isn't necessarily the cheapest at scale. Its standard US domestic card rate is currently 2.9% + $0.30 per successful transaction.\n\nMy recommended starting stack\n\nStripe Checkout for payments.\n\nStripe Billing for subscriptions.\n\nStripe Connect if you have multiple sellers.\n\nStripe Radar for fraud protection.\n\nWebhooks for reliable payment and subscription state updates.\n\nBottom line: Pick Stripe. Unless you have a specialized business model, there's little reason for an early-stage startup to spend engineering time building around a more complicated payment provider.\n\nStart with Stripe's API documentation.",
+ "sources": [
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments/pricing"
+  },
+  {
+   "label": "How to Choose a Payment API in 2026",
+   "url": "https://apiscout.dev/guides/how-to-choose-payment-api"
+  }
+ ]
+}

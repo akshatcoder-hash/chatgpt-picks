@@ -1,0 +1,21 @@
+{
+ "text": "My pick: OpenAI API\n\nIf I were building a new app in December 2026 and had to choose just one LLM provider, I'd choose OpenAI.\n\nNot necessarily because every OpenAI model is the smartest, but because it offers the strongest all-around platform for building and shipping AI-powered products.\n\nWhy OpenAI?\n\nBroad capabilities: Text, image understanding, audio, voice, reasoning, and multimodal applications.\n\nAgent development: Tool calling, structured outputs, and capabilities for building sophisticated AI agents.\n\nDeveloper ecosystem: Mature SDKs, documentation, integrations, and community support.\n\nModel variety: Smaller, cheaper models for routine tasks and powerful models for complex reasoning.\n\nRoom to grow: You can start with a simple chatbot and evolve into a much more sophisticated AI product.\n\nWhat I'd use\n\nOpenAI API\n\nMy recommendation\n\nPrimary AI infrastructure\n\nMain application: GPT-6.2 Sol\n\nComplex reasoning: GPT-6.3 Astra\n\nHigh-volume inexpensive tasks: GPT-6 Luna\n\nStructured responses: JSON schema outputs\n\nAgent workflows: Function/tool calling\n\nCurrent published model pricing varies by model and processing mode.\n\nOpenAI API documentation · Developer platform · Pricing\n\nWhy not Claude or Gemini?\n\nProvider\n\nMy assessment\n\nOpenAI\n\nBest overall default\n\nAnthropic Claude\n\nExcellent for coding and agentic workflows\n\nGoogle Gemini\n\nExcellent for multimodal and cost-sensitive applications\n\nClaude is a particularly strong alternative for coding-heavy products, while Gemini is attractive for long-context and multimodal workloads.\n\nOne important architectural recommendation\n\nEven if you choose OpenAI, build a provider abstraction into your backend.\n\nThat way, you can switch to Claude or Gemini later without rewriting your entire application.\n\nMy final answer: OpenAI API. I'd start there, ship the product, and optimize model selection based on actual usage and costs.\n\nOne question that would change my recommendation: What kind of app are you building? A SaaS product, AI agent, chatbot, coding assistant, or something else?",
+ "sources": [
+  {
+   "label": "Pricing",
+   "url": "https://developers.openai.com/api/docs/pricing?abtest=true"
+  },
+  {
+   "label": "Anthropic List Prices",
+   "url": "https://assets.claude.com/b53f28c41b080e9544977cc2e67c482f1a137781.pdf#page=1"
+  },
+  {
+   "label": "OpenAI vs Anthropic vs Google Gemini APIs for Business Applications",
+   "url": "https://www.zentricsolutions.com/blogs/openai-vs-anthropic-vs-google-gemini-api"
+  },
+  {
+   "label": "Which LLM API do AI models recommend you build on? (September 2026)",
+   "url": "https://www.glamdringresearch.com/index/llm-apis"
+  }
+ ]
+}

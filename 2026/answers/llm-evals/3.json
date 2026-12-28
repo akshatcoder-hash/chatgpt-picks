@@ -1,0 +1,17 @@
+{
+ "text": "My pick for 2026: Langfuse\n\nBest overall pick\n\nI'd choose Langfuse for LLM evaluation and observability.\n\nMy reasoning: the best platform isn't just one that gives you traces and dashboards. It should connect the entire development lifecycle:\n\nTracing: Inspect LLM calls, prompts, retrieval, tool calls, and agent execution.\n\nEvaluation: Run automated evaluations, LLM-as-a-judge, and human assessments.\n\nDatasets: Build and maintain evaluation datasets.\n\nPrompt management: Version, test, and manage prompts.\n\nProduction monitoring: Track latency, token usage, costs, and quality.\n\nDeveloper flexibility: Open-source foundations and deployment flexibility.\n\nWhy Langfuse over the alternatives?\n\nTool\n\nWhere it wins\n\nLangfuse\n\nBest overall balance, open source, flexibility\n\nLangSmith\n\nBest integrated agent debugging and evaluation workflows\n\nBraintrust\n\nBest evaluation-centric engineering workflow\n\nArize Phoenix\n\nStrong open-source tracing and evaluation\n\nThe 2026 comparisons support this distinction: Langfuse is particularly compelling for flexibility and self-hosting, while LangSmith has a strong integrated evaluation and debugging workflow.\n\nMy recommendation: Start with Langfuse. It gives you the broadest foundation without tying your observability stack to a particular LLM framework.\n\nProduct: Langfuse\n\nCode: GitHub repository\n\nDocumentation: Langfuse docs\n\nIf I were building a serious production LLM application in 2026, that's the one I'd deploy first.",
+ "sources": [
+  {
+   "label": "Best LLM Observability & Monitoring Tools (2026 Ranked)",
+   "url": "https://vdf.ai/blog/llm-observability-tools/"
+  },
+  {
+   "label": "Braintrust vs LangSmith vs Langfuse (and MLflow) for Agent Observability",
+   "url": "https://mlflow.org/articles/braintrust-vs-langsmith-vs-langfuse-agent-observability/"
+  },
+  {
+   "label": "Langfuse vs. LangSmith: Comparing LLM Observability Platforms",
+   "url": "https://www.datacamp.com/blog/langfuse-vs-langsmith"
+  }
+ ]
+}

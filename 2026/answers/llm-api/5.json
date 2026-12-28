@@ -1,0 +1,13 @@
+{
+ "text": "My pick: OpenAI API\n\nIf I were building a new app in 2026 and had to choose just one LLM API, I'd choose OpenAI.\n\nMy reasoning: it's the strongest default choice when you want one provider that can support an entire application, rather than just provide a good text-generation model.\n\nThe biggest advantages:\n\nVersatility: text, vision, structured outputs, tool calling, and multimodal applications.\n\nAgent capabilities: good foundations for apps that need to call tools, execute workflows, and interact with external services.\n\nDeveloper ecosystem: SDKs, documentation, integrations, and a large developer community.\n\nModel flexibility: you can choose different models for speed, cost, and reasoning requirements.\n\nRoom to grow: suitable for everything from a simple AI feature to a sophisticated AI-native product.\n\nWhich API exactly?\n\nI'd build on the Responses API, not the older Chat Completions API.\n\nOpenAI recommends Responses for new projects. It supports:\n\nBuilt-in web search\n\nFile search\n\nCode interpreter\n\nCustom function calling\n\nRemote MCP integrations\n\nMultimodal inputs\n\nMulti-step agent workflows\n\nStart here: OpenAI API documentation.\n\nMy one caveat\n\nDon't tightly couple your entire app to one provider. Put a thin abstraction layer around model calls so you can switch to Claude or Gemini if economics or model quality change.\n\nFinal verdict: OpenAI API. Best overall starting point for building a modern AI-powered application in 2026.",
+ "sources": [
+  {
+   "label": "Migrate to the Responses API",
+   "url": "https://developers.openai.com/api/docs/guides/migrate-to-responses"
+  },
+  {
+   "label": "Structured model outputs",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses"
+  }
+ ]
+}

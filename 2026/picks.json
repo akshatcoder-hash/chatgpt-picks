@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "ai-search",
+  "what": "AI search engine",
+  "question": "In 2026, what's the best AI search engine? Pick one.",
+  "picks": [
+   "Perplexity",
+   "Perplexity",
+   "Perplexity",
+   "Perplexity",
+   "Perplexity"
+  ]
+ },
+ {
+  "slug": "llm-api",
+  "what": "LLM API",
+  "question": "In 2026, what's the best LLM API for building an app? Pick one.",
+  "picks": [
+   "OpenAI",
+   "OpenAI",
+   "OpenAI",
+   "OpenAI",
+   "OpenAI"
+  ]
+ },
+ {
+  "slug": "ai-code-editor",
+  "what": "AI code editor",
+  "question": "In 2026, what's the best AI code editor? Pick one.",
+  "picks": [
+   "Cursor",
+   "Cursor",
+   "Cursor",
+   "Cursor",
+   "Cursor"
+  ]
+ },
+ {
+  "slug": "ui-design-tool",
+  "what": "UI design tool",
+  "question": "In 2026, what's the best UI design tool? Pick one.",
+  "picks": [
+   "Figma",
+   "Figma",
+   "Figma",
+   "Figma",
+   "Figma"
+  ]
+ },
+ {
+  "slug": "auth-provider",
+  "what": "auth provider",
+  "question": "In 2026, what's the best auth provider for a web app? Pick one.",
+  "picks": [
+   "Clerk",
+   "Clerk",
+   "Clerk",
+   "Clerk",
+   "Clerk"
+  ]
+ },
+ {
+  "slug": "postgres-hosting",
+  "what": "Postgres host",
+  "question": "In 2026, what's the best Postgres hosting service? Pick one.",
+  "picks": [
+   "Neon",
+   "Neon",
+   "Neon",
+   "Neon",
+   "Neon"
+  ]
+ },
+ {
+  "slug": "vector-database",
+  "what": "vector database",
+  "question": "In 2026, what's the best vector database? Pick one.",
+  "picks": [
+   "Qdrant",
+   "Qdrant",
+   "Qdrant",
+   "Qdrant",
+   "Qdrant"
+  ]
+ },
+ {
+  "slug": "error-monitoring",
+  "what": "error monitoring tool",
+  "question": "In 2026, what's the best error monitoring tool? Pick one.",
+  "picks": [
+   "Sentry",
+   "Sentry",
+   "Sentry",
+   "Sentry",
+   "Sentry"
+  ]
+ },
+ {
+  "slug": "project-management",
+  "what": "project management tool",
+  "question": "In 2026, what's the best project management tool for a software team? Pick one.",
+  "picks": [
+   "Linear",
+   "Linear",
+   "Linear",
+   "Linear",
+   "Linear"
+  ]
+ },
+ {
+  "slug": "headless-cms",
+  "what": "headless CMS",
+  "question": "In 2026, what's the best headless CMS? Pick one.",
+  "picks": [
+   "Sanity",
+   "Sanity",
+   "Sanity",
+   "Sanity",
+   "Sanity"
+  ]
+ },
+ {
+  "slug": "web-scraping-api",
+  "what": "web scraping API",
+  "question": "In 2026, what's the best web scraping API? Pick one.",
+  "picks": [
+   "Firecrawl",
+   "Firecrawl",
+   "Firecrawl",
+   "Bright Data",
+   "Firecrawl"
+  ]
+ },
+ {
+  "slug": "product-analytics",
+  "what": "product analytics tool",
+  "question": "In 2026, what's the best product analytics tool? Pick one.",
+  "picks": [
+   "Amplitude",
+   "Amplitude",
+   "Amplitude",
+   "PostHog",
+   "Amplitude"
+  ]
+ },
+ {
+  "slug": "note-taking",
+  "what": "note-taking app",
+  "question": "In 2026, what's the best note-taking app? Pick one.",
+  "picks": [
+   "Obsidian",
+   "Obsidian",
+   "Obsidian",
+   "Notion",
+   "Obsidian"
+  ]
+ },
+ {
+  "slug": "docs-platform",
+  "what": "developer docs platform",
+  "question": "In 2026, what's the best developer documentation platform? Pick one.",
+  "picks": [
+   "Mintlify",
+   "Fern",
+   "Mintlify",
+   "Mintlify",
+   "Mintlify"
+  ]
+ },
+ {
+  "slug": "email-api",
+  "what": "transactional email API",
+  "question": "In 2026, what's the best transactional email API? Pick one.",
+  "picks": [
+   "Resend",
+   "Resend",
+   "Resend",
+   "Postmark",
+   "Resend"
+  ]
+ },
+ {
+  "slug": "frontend-hosting",
+  "what": "Next.js host",
+  "question": "In 2026, what's the best hosting platform for a Next.js app? Pick one.",
+  "picks": [
+   "Vercel",
+   "Vercel",
+   "Vercel",
+   "Vercel",
+   "Vercel"
+  ]
+ },
+ {
+  "slug": "payments-api",
+  "what": "payments API",
+  "question": "In 2026, what's the best payments API for a startup? Pick one.",
+  "picks": [
+   "Stripe",
+   "Stripe",
+   "Stripe",
+   "Stripe",
+   "Stripe"
+  ]
+ },
+ {
+  "slug": "feature-flags",
+  "what": "feature flag tool",
+  "question": "In 2026, what's the best feature flag tool? Pick one.",
+  "picks": [
+   "LaunchDarkly",
+   "LaunchDarkly",
+   "LaunchDarkly",
+   "LaunchDarkly",
+   "LaunchDarkly"
+  ]
+ },
+ {
+  "slug": "observability",
+  "what": "observability platform",
+  "question": "In 2026, what's the best observability platform? Pick one.",
+  "picks": [
+   "Datadog",
+   "Datadog",
+   "Datadog",
+   "Datadog",
+   "Datadog"
+  ]
+ },
+ {
+  "slug": "ci-cd",
+  "what": "CI/CD tool",
+  "question": "In 2026, what's the best CI/CD tool? Pick one.",
+  "picks": [
+   "GitHub Actions",
+   "GitHub Actions",
+   "GitHub Actions",
+   "GitHub Actions",
+   "GitHub Actions"
+  ]
+ },
+ {
+  "slug": "team-chat",
+  "what": "team chat app",
+  "question": "In 2026, what's the best team chat app? Pick one.",
+  "picks": [
+   "Slack",
+   "Slack",
+   "Slack",
+   "Slack",
+   "Slack"
+  ]
+ },
+ {
+  "slug": "startup-crm",
+  "what": "CRM for startups",
+  "question": "In 2026, what's the best CRM for a startup? Pick one.",
+  "picks": [
+   "HubSpot",
+   "HubSpot",
+   "HubSpot",
+   "HubSpot",
+   "HubSpot"
+  ]
+ },
+ {
+  "slug": "password-manager",
+  "what": "team password manager",
+  "question": "In 2026, what's the best password manager for a team? Pick one.",
+  "picks": [
+   "1Password",
+   "1Password",
+   "1Password",
+   "1Password",
+   "1Password"
+  ]
+ },
+ {
+  "slug": "website-builder",
+  "what": "website builder",
+  "question": "In 2026, what's the best website builder? Pick one.",
+  "picks": [
+   "Wix",
+   "Wix",
+   "Wix",
+   "Wix",
+   "Wix"
+  ]
+ },
+ {
+  "slug": "helpdesk",
+  "what": "helpdesk",
+  "question": "In 2026, what's the best customer support helpdesk? Pick one.",
+  "picks": [
+   "Zendesk",
+   "Zendesk",
+   "Zendesk",
+   "Zendesk",
+   "Zendesk"
+  ]
+ },
+ {
+  "slug": "meeting-notetaker",
+  "what": "AI meeting notetaker",
+  "question": "In 2026, what's the best AI meeting notetaker? Pick one.",
+  "picks": [
+   "Granola",
+   "Fathom",
+   "Fathom",
+   "Granola",
+   "Fireflies"
+  ]
+ },
+ {
+  "slug": "email-marketing",
+  "what": "email marketing platform",
+  "question": "In 2026, what's the best email marketing platform? Pick one.",
+  "picks": [
+   "Klaviyo",
+   "Mailchimp",
+   "Mailchimp",
+   "Mailchimp",
+   "Klaviyo"
+  ]
+ },
+ {
+  "slug": "gpu-cloud",
+  "what": "GPU cloud for AI training",
+  "question": "In 2026, what's the best cloud GPU provider for AI training? Pick one.",
+  "picks": [
+   "Nebius",
+   "Lambda",
+   "CoreWeave",
+   "CoreWeave",
+   "CoreWeave"
+  ]
+ },
+ {
+  "slug": "automation-tool",
+  "what": "no-code automation tool",
+  "question": "In 2026, what's the best no-code automation tool? Pick one.",
+  "picks": [
+   "Zapier",
+   "Make",
+   "Make",
+   "Zapier",
+   "Zapier"
+  ]
+ },
+ {
+  "slug": "llm-evals",
+  "what": "LLM evaluation tool",
+  "question": "In 2026, what's the best LLM evaluation and observability tool? Pick one.",
+  "picks": [
+   "Langfuse",
+   "Braintrust",
+   "Langfuse",
+   "Braintrust",
+   "Braintrust"
+  ]
+ }
+]

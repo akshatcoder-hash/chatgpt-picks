@@ -1,0 +1,17 @@
+{
+ "text": "Best vector database in 2026: Qdrant\n\nQdrant\n\nMy pick\n\nOpen-source · High-performance · Production-ready\n\nOfficial website\n\nIf I had to choose one vector database for a new production AI application in 2026, I'd choose Qdrant.\n\nWhy:\n\nExcellent performance: Efficient vector similarity search.\n\nFiltering: Strong metadata filtering alongside vector search, particularly important for real-world RAG applications.\n\nHybrid search: Supports combining dense and sparse retrieval.\n\nScalability: Supports distributed deployments and growing workloads.\n\nDeveloper experience: Straightforward APIs, SDKs, and deployment options.\n\nDeployment flexibility: Open-source self-hosting or managed cloud.\n\nThe main caveat\n\nQdrant isn't universally best:\n\nPinecone is better if you want fully managed infrastructure and minimal operations.\n\nMilvus is worth considering for enormous distributed datasets.\n\npgvector makes more sense if you're already heavily invested in PostgreSQL.\n\nRecent comparisons also support Qdrant's strong performance, although benchmarks vary by workload.\n\nMy verdict: Qdrant. It's the strongest default combination of performance, filtering, hybrid retrieval, flexibility, and open-source control.\n\nI'd build a new RAG or AI-agent application on it without hesitation.",
+ "sources": [
+  {
+   "label": "Vector Search Benchmarks",
+   "url": "https://qdrant.tech/benchmarks/"
+  },
+  {
+   "label": "Best Vector Databases 2026: Compared & Tested",
+   "url": "https://metarix.io/vector-database"
+  },
+  {
+   "label": "Vector Database Benchmark: 7 Open-Source Engines for RAG",
+   "url": "https://aimultiple.com/open-source-vector-databases?trk=article-ssr-frontend-pulse_little-text-block"
+  }
+ ]
+}

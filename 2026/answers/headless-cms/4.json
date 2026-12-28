@@ -1,0 +1,33 @@
+{
+ "text": "My pick for 2026: Sanity\n\nSanity\n\nMy overall pick\n\nsanity.io\n\nIf I had to choose just one headless CMS for a new project in 2026, I'd choose Sanity.\n\nIts biggest advantage is that it treats content as structured data rather than just pages in a traditional CMS.\n\nWhy Sanity wins\n\nExcellent content modeling: Define reusable, structured content types in code.\n\nDeveloper flexibility: Customizable React-based Studio, APIs, GROQ and GraphQL.\n\nVisual editing: Editors can preview and modify content in the context of the actual website.\n\nReal-time collaboration: Multiple editors can work together.\n\nAI-ready: Content Agent, MCP integrations and structured content make it well suited to AI-powered workflows.\n\nPricing\n\nPlan\n\nPrice\n\nFree\n\n$0\n\nGrowth\n\n$15/seat/month\n\nEnterprise\n\nCustom\n\nSee Sanity pricing.\n\nWhen I'd choose something else\n\nPayload: If I specifically wanted a TypeScript-native CMS integrated into my Next.js application.\n\nStrapi: If self-hosting and open-source control were top priorities.\n\nContentful: If I needed established enterprise content governance.\n\nFinal verdict: Sanity is my pick for the best all-around headless CMS in 2026, particularly for modern web applications, content-heavy websites, and multi-channel publishing.\n\nGet started: Sanity official website.",
+ "sources": [
+  {
+   "label": "Headless CMS",
+   "url": "https://www.sanity.io/unified-content-operations-system"
+  },
+  {
+   "label": "A very short introduction to the Sanity Content Operating System",
+   "url": "https://www.sanity.io/docs/getting-started/the-sanity-content-operating-system-an-introduction"
+  },
+  {
+   "label": "Blueprints, Canvas and 9 More Product Changelogs",
+   "url": "https://www.sanity.io/docs/changelog?product=a4406625-e3d8-4a92-8752-425f8158cbf4%2C211fc8cb-2b8f-498d-b6d0-a0a96fdac4d2%2Cd356fc3c-a3df-48b9-808a-123ecc5b320a%2C1a1d663c-2b5c-4f11-af0c-d2c1827f2b52%2C5bff0cab-3c11-4e2d-8126-c1ba911688c2%2Cca0cd5c4-0495-46b3-ac19-6f2a4442f227%2C5dcd7e35-ecbf-4545-b3da-3bd27aff8a6d%2C52ed9fa8-9e8d-4635-9659-7a575699d1ea%2C766a5852-8037-48e8-a867-111ea24cb972%2Cc91b88aa-f3eb-481f-879a-8a1cebc1297c%2C553b1946-b969-41c5-a1a7-e4fc8ee877c3"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://www.sanity.io/pricing"
+  },
+  {
+   "label": "How to choose a headless CMS in 2026",
+   "url": "https://vercel.com/i/how-to-choose-headless-cms"
+  },
+  {
+   "label": "Sanity vs Contentful vs Payload: Headless CMS in 2026",
+   "url": "https://dardo.studio/en/blog/sanity-vs-contentful-vs-payload/"
+  },
+  {
+   "label": "Strapi vs Sanity vs Payload vs Contentful",
+   "url": "https://indi.technology/insights/strapi-vs-sanity-vs-payload-vs-contentful"
+  }
+ ]
+}

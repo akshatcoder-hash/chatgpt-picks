@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: Resend\n\nBest overall\n\nI'd choose Resend for a new application or SaaS product.\n\nHere's why:\n\nExcellent developer experience: Clean API, modern SDKs, straightforward documentation.\n\nReact Email integration: Build transactional email templates using React components.\n\nGreat DX: Simple setup, useful logs, webhooks, and straightforward debugging.\n\nGood pricing: $20/month for 50,000 emails on its Pro plan.\n\nModern infrastructure: REST API, batch sending, scheduling, inbound email, and idempotency support.\n\nWhy not the alternatives?\n\nProvider\n\nMy assessment\n\nResend\n\nBest overall for modern applications\n\nPostmark\n\nBest if transactional deliverability is your overriding priority\n\nSendGrid\n\nBest for established enterprise-scale email ecosystems\n\nAmazon SES\n\nBest for minimizing sending costs\n\nPostmark is a particularly strong competitor, especially for mission-critical password resets, authentication codes, and receipts.\n\nPricing\n\nResend Pro, December 2026\n\n50,000 emails/month: $20\n\nAdditional emails: $0.90 per 1,000\n\nNo daily sending limit.\n\nResend pricing · Resend API documentation\n\nMy verdict: Start with Resend. I wouldn't overthink this decision in 2026. Unless you're operating at significant scale or have unusually demanding deliverability requirements, it's the one I'd build on.",
+ "sources": [
+  {
+   "label": "Email API for developers",
+   "url": "https://resend.com/features/email-api"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://resend.com/pricing?product=marketing"
+  },
+  {
+   "label": "Resend vs Postmark vs SendGrid: Best Transactional Email API for Developers in 2026",
+   "url": "https://whatpeopleuse.com/blog/resend-vs-postmark-vs-sendgrid"
+  },
+  {
+   "label": "Best Transactional Email APIs 2026: 8 Compared",
+   "url": "https://www.devdecide.com/blogs/best-transactional-email-api"
+  },
+  {
+   "label": "10 Best Transactional Email Services in 2026 (Tested)",
+   "url": "https://www.flozic.ai/blog/top-transactional-email-services"
+  }
+ ]
+}

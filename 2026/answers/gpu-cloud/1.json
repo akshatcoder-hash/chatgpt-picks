@@ -1,0 +1,21 @@
+{
+ "text": "My pick: Nebius AI Cloud\n\nBest overall pick for 2026\n\nI'd choose Nebius for AI model training in 2026.\n\nHere's why:\n\nBuilt for large-scale training: Offers NVIDIA H100, H200, B200, B300 and GB300 infrastructure.\n\nHigh-speed networking: Uses NVIDIA Quantum-2 InfiniBand for distributed multi-GPU training.\n\nExcellent pricing transparency: Published on-demand rates include:\n\nH100: $4.50/GPU-hour\n\nH200: $5.40/GPU-hour\n\nB200: $8.50/GPU-hour\n\nB300: $9.50/GPU-hour\n\nStrong orchestration: Managed Kubernetes and Soperator (Slurm on Kubernetes).\n\nScalability: Supports deployments from individual GPUs to large multi-node clusters.\n\nSources:\n\nWhy not the competition?\n\nProvider\n\nMy assessment\n\nNebius\n\nBest overall balance\n\nCoreWeave\n\nExcellent for massive enterprise-scale training\n\nLambda\n\nExcellent developer-friendly alternative\n\nRunPod\n\nAttractive for budget-conscious experimentation\n\nAWS\n\nBest if deeply integrated into AWS already\n\nCoreWeave is a particularly strong alternative for organizations needing enormous dedicated GPU capacity.\n\nMy verdict: Start with Nebius. Its combination of GPU hardware, InfiniBand networking, transparent pricing and training infrastructure makes it my strongest overall choice.\n\nOfficial website: Nebius AI Cloud.\n\nOne important caveat: verify actual GPU availability and benchmark your training workload before committing to a long-term contract. Infrastructure performance varies with cluster size and workload.",
+ "sources": [
+  {
+   "label": "Compute — GPU and CPU infrastructure for AI on Nebius",
+   "url": "https://nebius.com/compute"
+  },
+  {
+   "label": "NVIDIA GPU Pricing",
+   "url": "https://nebius.com/prices?refer=similarlabs_model-deployment_nebius"
+  },
+  {
+   "label": "GPU Clusters for AI Training: How to Choose One in 2026",
+   "url": "https://www.runpod.io/articles/guides/gpu-clusters-for-ai-training"
+  },
+  {
+   "label": "CoreWeave vs Lambda vs Nebius: renting US GPU capacity for enterprise AI",
+   "url": "https://technologymatch.com/blog/coreweave-vs-lambda-vs-nebius-gpu-capacity-enterprise-ai"
+  }
+ ]
+}

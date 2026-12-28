@@ -1,0 +1,13 @@
+{
+ "text": "Amplitude.\n\nIf I had to pick just one product analytics tool in 2026, I'd choose Amplitude.\n\nIt's my strongest all-around recommendation for teams that want to understand user behavior, improve retention, optimize conversion, and make product decisions based on data.\n\nWhy Amplitude?\n\nBehavioral analytics: Excellent funnel, retention, path, and cohort analysis.\n\nUser segmentation: Understand which users engage, convert, and churn.\n\nSession replay: See what users actually do inside your product.\n\nExperimentation: Test product changes and measure their impact.\n\nAI capabilities: Ask questions about behavioral data and surface insights.\n\nIt also offers a free tier with 2 million events per month and unlimited seats.\n\nMy verdict: Amplitude is the best overall choice if you're building a serious product analytics practice.\n\nThe one exception: if you're a very engineering-led startup that wants analytics, session replay, feature flags, and experimentation in one developer-oriented platform, I'd consider PostHog.\n\nBut my one pick remains Amplitude.\n\nExplore Amplitude · See pricing",
+ "sources": [
+  {
+   "label": "10 Best Product Analytics Tools for 2026",
+   "url": "https://amplitude.com/compare/best-product-analytics-tools"
+  },
+  {
+   "label": "Amplitude Pricing",
+   "url": "https://www.amplitude.com/pricing?siteLocation=nav"
+  }
+ ]
+}

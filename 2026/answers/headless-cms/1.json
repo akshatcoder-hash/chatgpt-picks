@@ -1,0 +1,17 @@
+{
+ "text": "My pick for 2026: Sanity\n\nBest overall\n\nIf I had to choose just one headless CMS for a new project in 2026, I'd choose Sanity.\n\nIts biggest advantage is that it treats content as structured data rather than simply pages in a traditional CMS.\n\nWhy Sanity?\n\nFlexible content modeling: Build reusable content structures for websites, apps, marketplaces, and multi-channel platforms.\n\nExcellent developer experience: React-based Studio, TypeScript schemas, GROQ and GraphQL.\n\nReal-time collaboration: Multiple editors can work on content simultaneously.\n\nVisual editing: Editors can preview content in the context of the actual website.\n\nAI-ready: Content Agent, MCP support, and automation capabilities make it attractive for AI-driven applications.\n\nGood entry-level pricing: Free plan available; Growth starts at $15 per seat/month.\n\nWhen I'd choose something else\n\nThe main exception is if you specifically want to own and self-host the entire CMS infrastructure. In that case, I'd seriously consider Payload CMS.\n\nMy final verdict: Sanity. It's the strongest all-around choice for a modern, developer-led headless CMS project in 2026.\n\nGet started: Sanity official website · Pricing · Documentation.",
+ "sources": [
+  {
+   "label": "Pricing",
+   "url": "https://www.sanity.io/pricing"
+  },
+  {
+   "label": "Digital transformation: A headless CMS comparison",
+   "url": "https://www.contentful.com/blog/headless-cms-comparison/"
+  },
+  {
+   "label": "Best Headless CMS Platforms for Enterprise Teams",
+   "url": "https://pantheon.io/learning-center/headless/best-cms"
+  }
+ ]
+}

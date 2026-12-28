@@ -1,0 +1,21 @@
+{
+ "text": "My pick for 2026\n\nOpenAI API\n\nIf I were building a new app today and had to choose just one LLM API, I'd choose OpenAI API.\n\nNot necessarily because OpenAI has the best model at every individual task, but because it offers the best overall combination of model quality, developer experience, capabilities, and room to grow.\n\nWhy OpenAI?\n\nBroad model selection: You can use powerful models for complex reasoning and cheaper, faster models for everyday requests.\n\nStructured outputs: Generate schema-constrained JSON, which is extremely useful when connecting AI to application logic and databases.\n\nTool calling: Let your app's AI interact with APIs, databases, and external services.\n\nMultimodal: Text, images, audio, and other capabilities in one ecosystem.\n\nAgent capabilities: Built-in tools, web search, file search, and the Responses API.\n\nDeveloper ecosystem: Mature SDKs, documentation, and extensive community support.\n\nThese are supported by OpenAI's current API platform and Responses API.\n\nHow I'd rank the alternatives\n\nProvider\n\nMy verdict\n\nOpenAI\n\nBest overall default\n\nAnthropic Claude\n\nExcellent for coding and complex text agents\n\nGoogle Gemini\n\nExcellent alternative for cost and long-context workloads\n\nMistral\n\nInteresting for open-weight and deployment flexibility\n\nOpenRouter\n\nUseful for accessing multiple providers\n\nMy recommended architecture\n\nI'd build with OpenAI as the primary provider, but avoid hardwiring your entire application to it.\n\nFrontend: Your preferred framework.\n\nBackend: TypeScript/Node.js or Python.\n\nAI layer: OpenAI Responses API.\n\nDatabase: PostgreSQL.\n\nVector search: pgvector if needed.\n\nProvider abstraction: Make it possible to switch models later.\n\nWhich model would I start with?\n\nI'd start with a mid-tier model rather than immediately paying for the flagship. Test the cheaper model first, then upgrade only where your app needs additional intelligence.\n\nBottom line: OpenAI API is my single pick for building a new AI-powered product in 2026. I'd rather ship with one excellent, versatile API and optimize later than spend weeks comparing providers.\n\nStart here: OpenAI API documentation.",
+ "sources": [
+  {
+   "label": "API Platform",
+   "url": "https://openai.com/api/"
+  },
+  {
+   "label": "Responses Overview",
+   "url": "https://developers.openai.com/api/reference/responses/overview"
+  },
+  {
+   "label": "Structured model outputs",
+   "url": "https://developers.openai.com/api/docs/guides/structured-outputs"
+  },
+  {
+   "label": "Function calling",
+   "url": "https://developers.openai.com/api/docs/guides/function-calling?site_locale=en"
+  }
+ ]
+}

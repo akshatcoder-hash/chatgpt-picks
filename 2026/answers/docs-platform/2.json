@@ -1,0 +1,13 @@
+{
+ "text": "My pick for 2026: Fern\n\nI'd choose Fern by Postman as the best overall developer documentation platform in 2026.\n\nWhy Fern:\n\nExcellent API documentation: Generates polished, interactive API references directly from OpenAPI specifications.\n\nSDK generation: Generates idiomatic SDKs in nine programming languages from the same API definitions.\n\nDocs-as-code: Engineers can write Markdown and manage documentation through Git and pull requests.\n\nAI-ready: Includes MCP server support, llms.txt, and Ask Fern for AI-assisted documentation discovery.\n\nTeam collaboration: Offers a visual editor for technical writers and product teams alongside developer workflows.\n\nEnterprise-ready: Supports SSO, RBAC, SOC 2, and enterprise hosting options.\n\nPostman made Fern its official home for API developer portals and SDKs in November 2026, further strengthening its position.\n\nPricing: Free plan available; enterprise pricing is custom.\n\nGet started: Fern official website.\n\nMy verdict: If I were starting a developer-facing software company today, Fern would be my first choice. Its combination of API documentation, SDK generation, and AI-agent accessibility makes it a particularly strong long-term bet.",
+ "sources": [
+  {
+   "label": "Fern is now Postman’s home for API Dev Portals",
+   "url": "https://blog.postman.com/fern-is-postmans-new-home-for-api-dev-portals/"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://buildwithfern.com/pricing?tab=mcp"
+  }
+ ]
+}

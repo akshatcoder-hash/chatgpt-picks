@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: Datadog\n\nBest overall\n\nI'd choose Datadog for the best all-around observability platform in 2026.\n\nHere's why:\n\nUnified observability: Metrics, logs, traces, infrastructure, application performance, databases, and user experience in one platform.\n\nExcellent integrations: More than 1,000 integrations across cloud providers, Kubernetes, databases, and development tools.\n\nStrong troubleshooting: Correlates logs, metrics, and traces so engineers can move from an alert to its root cause.\n\nAI-powered investigations: Bits AI helps investigate incidents and identify potential root causes.\n\nOpenTelemetry support: You can use standard OpenTelemetry instrumentation rather than becoming entirely dependent on proprietary agents.\n\nDatadog was also named a Leader in Gartner's 2026 Magic Quadrant for Observability Platforms, positioned highest in Ability to Execute.\n\nThe one caveat\n\nCost. Datadog can become expensive as log volume, monitored hosts, and APM usage grow. Its pricing deserves careful attention before committing.\n\nFinal verdict\n\nCategory\n\nMy pick\n\nBest overall\n\nDatadog\n\nBest open-source ecosystem\n\nGrafana\n\nBest automated root-cause analysis alternative\n\nDynatrace\n\nBest tracing-focused alternative\n\nHoneycomb\n\nBottom line: If I were selecting one observability platform for a modern engineering organization in 2026, I'd pick Datadog.\n\nWebsite: Datadog.",
+ "sources": [
+  {
+   "label": "Datadog named Leader in 2026 Gartner® Magic Quadrant™ for Observability Platforms",
+   "url": "https://www.datadoghq.com/blog/datadog-observability-platforms-gartner-magic-quadrant-2026/"
+  },
+  {
+   "label": "Gartner Magic Quadrant for Observability Platforms",
+   "url": "https://www.gartner.com/en/documents/8114397"
+  },
+  {
+   "label": "OpenTelemetry in Datadog",
+   "url": "https://docs.datadoghq.com/opentelemetry/"
+  },
+  {
+   "label": "Observe any stack, app, or agent",
+   "url": "https://www.datadoghq.com/products/observability/"
+  },
+  {
+   "label": "State of Play 2026: Observability and APM",
+   "url": "https://www.ciopages.com/state-of-play/observability-apm-platform/2026"
+  }
+ ]
+}

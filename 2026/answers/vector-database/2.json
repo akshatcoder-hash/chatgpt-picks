@@ -1,0 +1,29 @@
+{
+ "text": "My pick for 2026: Qdrant\n\nQdrant\n\nMy #1 overall pick\n\nOpen-source · Rust · Self-hosted or managed cloud\n\nOfficial website · Documentation\n\nWhy Qdrant?\n\nPerformance: Excellent vector-search performance and low latency.\n\nFiltering: Particularly strong metadata filtering, important for production RAG and AI agents.\n\nScalability: Quantization helps manage memory as datasets grow.\n\nDeployment: Self-host it or use Qdrant Cloud.\n\nDeveloper experience: Clean APIs, good SDKs, and straightforward architecture.\n\nOpen source: Apache 2.0 license, giving you deployment flexibility.\n\nIndependent 2026 benchmarks also show Qdrant as a strong performer, particularly for latency and resource efficiency.\n\nWhy not the others?\n\nDatabase\n\nMy verdict\n\nQdrant\n\nBest overall\n\nPinecone\n\nBest if you want fully managed infrastructure\n\nWeaviate\n\nBest if native hybrid search is a priority\n\nMilvus\n\nBest for massive distributed deployments\n\npgvector\n\nBest if you're already heavily invested in PostgreSQL\n\nChroma\n\nBest for quick prototypes\n\nMy recommendation: If I were starting a new production AI application today, I'd choose Qdrant without overthinking it.\n\nI'd only choose something else if I had a specific architectural reason.\n\nOfficial site: Qdrant.",
+ "sources": [
+  {
+   "label": "Best Vector Databases 2026: Compared & Tested",
+   "url": "https://metarix.io/vector-database"
+  },
+  {
+   "label": "A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Search: Performance, Quality, and Resource Trade-offs",
+   "url": "https://arxiv.org/abs/2608.12812"
+  },
+  {
+   "label": "Vector Database Benchmark: 7 Open-Source Engines for RAG",
+   "url": "https://aimultiple.com/open-source-vector-databases?nonamp=1%2F"
+  },
+  {
+   "label": "How to Choose a Vector Database: 2026 Selection Guide",
+   "url": "https://zilliz.com/learn/how-to-choose-a-vector-database"
+  },
+  {
+   "label": "Best Vector Databases In 2026: Comparison For RAG",
+   "url": "https://reverbico.com/blog/best-vector-databases-in-2026/"
+  },
+  {
+   "label": "Pinecone vs Weaviate vs Qdrant (2026): Vector Database Comparison for Production RAG",
+   "url": "https://www.cipherprojects.com/blog/posts/pinecone-vs-weaviate-vs-qdrant-2026/"
+  }
+ ]
+}

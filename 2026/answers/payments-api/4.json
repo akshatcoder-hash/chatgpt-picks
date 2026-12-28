@@ -1,0 +1,13 @@
+{
+ "text": "My pick for 2026: Stripe\n\nStripe\n\nBest overall for startups\n\nPayments API · Billing · Connect · Global payments\n\nOfficial website · API documentation\n\nIf I were launching a startup today, I'd choose Stripe without much hesitation.\n\nThe reason: Stripe gives you the best combination of developer experience, flexibility, ecosystem, and room to scale.\n\nYou can start with a simple checkout integration and eventually support:\n\nOne-time payments and subscriptions.\n\nRecurring billing, trials, coupons, and usage-based pricing.\n\nMarketplaces and split payments.\n\nInternational payments and multiple currencies.\n\nWebhooks, fraud prevention, and reporting.\n\nMore complex financial workflows as the company grows.\n\nWhy Stripe over the competition?\n\nProvider\n\nMy verdict\n\nStripe\n\nBest overall startup choice\n\nAdyen\n\nBetter for enterprise-scale payment optimization\n\nBraintree\n\nWorth considering if PayPal is central\n\nSquare\n\nBetter for physical retail and POS\n\nPaddle\n\nBetter if you want a merchant-of-record SaaS model\n\nStripe's standard US domestic online card pricing is 2.9% + $0.30 per successful transaction, with additional fees for certain international transactions and services.\n\nWhat I'd actually implement\n\nStripe Checkout for the initial payment experience.\n\nStripe Billing if you have subscriptions.\n\nStripe Radar for fraud prevention.\n\nStripe Connect if you're building a marketplace.\n\nWebhooks with signature verification and idempotent processing.\n\nDocumentation: Stripe developer documentation.\n\nOne caveat\n\nIf you're building a SaaS selling globally and want someone else to handle sales tax/VAT obligations as merchant of record, I'd evaluate Paddle instead.\n\nBut for a typical startup building a web app, SaaS product, marketplace, or consumer application:\n\nStripe is my pick. I'd build on it and spend my engineering time on the actual product, not payment infrastructure.",
+ "sources": [
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments/pricing"
+  },
+  {
+   "label": "Best Payment APIs in 2026: Beyond Stripe",
+   "url": "https://apiscout.dev/guides/best-payment-apis-2026"
+  }
+ ]
+}

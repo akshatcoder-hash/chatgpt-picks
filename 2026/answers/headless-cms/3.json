@@ -1,0 +1,17 @@
+{
+ "text": "My pick for 2026: Sanity\n\nMy overall winner\n\nI'd choose Sanity for most modern web applications and content-driven products.\n\nWhy Sanity?\n\nDeveloper experience: Define content schemas in TypeScript/JavaScript and keep your content architecture version-controlled.\n\nFlexibility: Build virtually any content model rather than being constrained by a rigid CMS structure.\n\nReal-time collaboration: Multiple editors can work on content simultaneously.\n\nExcellent APIs: GROQ and GraphQL make querying structured content powerful.\n\nCustomizable Studio: Build an editorial interface around your actual business requirements.\n\nAI readiness: Its Agent API, Functions and MCP integrations make it particularly interesting for AI-powered workflows.\n\nSanity also has a free tier, with its Growth plan starting at $15 per seat/month.\n\nWhy not the others?\n\nCMS\n\nMy reason\n\nContentful\n\nExcellent enterprise governance, but less flexible.\n\nStoryblok\n\nBetter if visual editing for marketers is the priority.\n\nStrapi\n\nBetter if self-hosting and infrastructure ownership matter.\n\nPrismic\n\nGood for simpler, component-driven websites.\n\nFinal verdict\n\nSanity is my pick.\n\nI'd use it with:\n\nNext.js for the frontend.\n\nTypeScript for application development.\n\nSanity Studio for content management.\n\nVercel for deployment.\n\nThe main caveat: Sanity rewards developer investment. If you want a ready-made editorial experience with minimal customization, Storyblok may be a better choice.\n\nBut if I'm starting a serious new digital product in 2026, I'm choosing Sanity.",
+ "sources": [
+  {
+   "label": "Digital transformation: A headless CMS comparison",
+   "url": "https://www.contentful.com/blog/headless-cms-comparison/"
+  },
+  {
+   "label": "What's the Best Headless CMS in 2026: Storyblok, Sanity, or Contentful?",
+   "url": "https://www.monterail.com/blog/which-cms-to-choose"
+  },
+  {
+   "label": "Sanity vs Contentful: Which Headless CMS to Choose",
+   "url": "https://www.flowninja.com/blog/sanity-vs-contentful"
+  }
+ ]
+}

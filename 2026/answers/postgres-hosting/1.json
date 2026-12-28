@@ -1,0 +1,17 @@
+{
+ "text": "My pick: Neon\n\nBest overall pick for 2026\n\nWebsite: neon.com\n\nNeon is my choice for most new applications, SaaS products, and developer projects.\n\nWhy Neon?\n\nReal PostgreSQL — You get PostgreSQL, not a proprietary database pretending to be Postgres.\n\nDatabase branching — Create isolated database branches for development, testing, and pull requests.\n\nServerless scaling — Compute scales with demand and can automatically scale to zero when idle.\n\nDeveloper experience — Excellent workflows for modern frameworks and serverless applications.\n\nFlexible pricing — Start free and pay based on actual resource usage.\n\nPricing\n\nPlan\n\nPrice\n\nFree\n\n$0\n\nLaunch\n\nUsage-based\n\nScale\n\nUsage-based\n\nThe paid Launch plan currently lists compute at $0.106/CU-hour and storage at $0.35/GB-month. Scale adds production-oriented features such as SLAs, private networking, and additional security controls.\n\nThe one caveat\n\nIf you're running a mission-critical, always-on enterprise database where predictable high availability, traditional PostgreSQL operations, and specialist support matter more than developer convenience, I'd evaluate Crunchy Bridge or AWS RDS instead.\n\nFinal verdict: Neon.\n\nI would start a new application on Neon in 2026 unless I had a specific infrastructure requirement that ruled it out.",
+ "sources": [
+  {
+   "label": "Neon plans",
+   "url": "https://neon.com/docs/introduction/plans?a=e2fbc6ef-d34c-4ec3-87a8-61192c8e3b1e"
+  },
+  {
+   "label": "How to choose the right managed Postgres provider in 2026 | Engineering",
+   "url": "https://clickhouse.com/resources/engineering/choose-managed-postgresql-provider%5C"
+  },
+  {
+   "label": "Fully Managed Postgres on AWS with Crunchy Bridge",
+   "url": "https://www.crunchydata.com/cloud/aws"
+  }
+ ]
+}

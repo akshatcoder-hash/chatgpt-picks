@@ -1,0 +1,17 @@
+{
+ "text": "Best cloud GPU provider for AI training in 2026: CoreWeave\n\nMy pick: CoreWeave\n\nIf I had to choose just one provider for serious AI model training in 2026, I'd choose CoreWeave.\n\nMy reasoning: AI training is primarily about GPU availability, high-speed networking, distributed compute performance, and the ability to scale reliably. CoreWeave is particularly strong in those areas.\n\nWhy CoreWeave wins\n\nLatest NVIDIA hardware: Access to Blackwell and Vera Rubin systems.\n\nDistributed training: High-performance GPU interconnects and infrastructure designed for multi-node workloads.\n\nProven scale: Its MLPerf Training results include a 256-GPU, four-rack Vera Rubin training submission.\n\nAI-native infrastructure: Built around GPU-heavy workloads rather than adapting a general-purpose cloud.\n\nMy recommendation\n\nChoose CoreWeave if you're training foundation models, LLMs, or doing serious distributed training.\n\nOfficial website: CoreWeave.\n\nOne caveat: For small experiments or individual GPU instances, RunPod may be cheaper and easier to get started with. But if I must pick one provider for serious AI training in 2026, it's CoreWeave.",
+ "sources": [
+  {
+   "label": "GPU Compute | High-Performance NVIDIA GPUs",
+   "url": "https://www.coreweave.com/products/gpu-compute"
+  },
+  {
+   "label": "CoreWeave Delivers NVIDIA Vera Rubin NVL72 at Scale",
+   "url": "https://coreweave.com/news/coreweave-delivers-nvidia-vera-rubin-nvl72-performance-at-production-scale-starting-with-cognition"
+  },
+  {
+   "label": "CoreWeave’s Multi-Rack NVIDIA Vera Rubin MLPerf v6.1 Results",
+   "url": "https://coreweave.com/blog/coreweave-becomes-the-first-cloud-provider-to-deliver-multi-rack-nvidia-vera-rubin-results-in-mlperf-r-training-v6-1"
+  }
+ ]
+}

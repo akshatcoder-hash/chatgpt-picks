@@ -1,0 +1,17 @@
+{
+ "text": "My pick for 2026\n\nVercel\n\nI'd choose Vercel for hosting a Next.js application in 2026.\n\nWhy Vercel wins:\n\nNative Next.js support – Vercel maintains Next.js, so new framework features get first-class support.\n\nZero-config deployment – Connect GitHub, push code, and deploy.\n\nExcellent performance – Global CDN, caching, streaming, and server-side rendering.\n\nPreview deployments – Every pull request gets its own deployment URL.\n\nFull-stack capabilities – Serverless functions, cron jobs, storage, and background workflows.\n\nLess infrastructure work – Spend time building your product instead of managing servers.\n\nSources:\n\nThe one caveat: Watch usage-based pricing as your traffic grows. Vercel isn't necessarily the cheapest option.\n\nMy recommendation\n\nPersonal projects and MVPs: Vercel Hobby.\n\nCommercial applications: Vercel Pro.\n\nHigh-traffic production apps: Vercel Pro or Enterprise, depending on requirements.\n\nOfficial links:\n\nVercel\n\nPricing\n\nNext.js deployment documentation\n\nBottom line: If I'm starting a new Next.js project today and have to pick exactly one hosting provider, I'm picking Vercel.",
+ "sources": [
+  {
+   "label": "Next.js on Vercel",
+   "url": "https://vercel.com/docs/frameworks/full-stack/nextjs"
+  },
+  {
+   "label": "Next.js on Vercel vs Cloudflare",
+   "url": "https://vercel.com/kb/guide/next-js-on-vercel-vs-cloudflare"
+  },
+  {
+   "label": "Platform",
+   "url": "https://vercel.com/platform"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "text": "My pick: Cursor.\n\nBest overall pick for 2026\n\nWhy Cursor:\n\nExcellent AI agents: Can understand your codebase, plan features, edit multiple files, run commands, and debug.\n\nModel flexibility: Access models from Anthropic, OpenAI, Google, and Cursor.\n\nGreat developer experience: Fast autocomplete, inline edits, codebase search, and reviewable changes.\n\nMature workflow: Combines traditional coding with increasingly autonomous AI development.\n\nIt also builds on the familiar VS Code experience, making migration relatively painless.\n\nPrice: Starts free; individual paid plan around $20/month.\n\nOfficial website: Download Cursor\n\nMy verdict: If I could install only one AI code editor today, it would be Cursor.\n\nI wouldn't overthink the alternatives. Start with Cursor.",
+ "sources": [
+  {
+   "label": "Cursor vs Claude Code vs Devin Desktop: Best AI Coding Tools",
+   "url": "https://www.sitepoint.com/best-ai-coding-tools-2026/"
+  },
+  {
+   "label": "The Best AI Coding Assistants in 2026, Compared",
+   "url": "https://daily.dev/blog/best-ai-coding-assistants-comparison/"
+  },
+  {
+   "label": "Cursor vs Windsurf: Which AI Code Editor Is Best for Python?",
+   "url": "https://realpython.com/cursor-vs-windsurf-python/"
+  }
+ ]
+}

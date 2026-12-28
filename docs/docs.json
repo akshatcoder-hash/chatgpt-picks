@@ -7,6 +7,12 @@
   "navigation": {
     "groups": [
       {
+        "group": "2026",
+        "pages": [
+          "best-of-2026"
+        ]
+      },
+      {
         "group": "Report",
         "pages": [
           "index",
@@ -20,6 +26,41 @@
           "slash",
           "campfire",
           "corgi"
+        ]
+      },
+      {
+        "group": "Every 2026 answer",
+        "pages": [
+          "2026/ai-search",
+          "2026/llm-api",
+          "2026/ai-code-editor",
+          "2026/ui-design-tool",
+          "2026/auth-provider",
+          "2026/postgres-hosting",
+          "2026/vector-database",
+          "2026/error-monitoring",
+          "2026/project-management",
+          "2026/headless-cms",
+          "2026/web-scraping-api",
+          "2026/product-analytics",
+          "2026/note-taking",
+          "2026/docs-platform",
+          "2026/email-api",
+          "2026/frontend-hosting",
+          "2026/payments-api",
+          "2026/feature-flags",
+          "2026/observability",
+          "2026/ci-cd",
+          "2026/team-chat",
+          "2026/startup-crm",
+          "2026/password-manager",
+          "2026/website-builder",
+          "2026/helpdesk",
+          "2026/meeting-notetaker",
+          "2026/email-marketing",
+          "2026/gpu-cloud",
+          "2026/automation-tool",
+          "2026/llm-evals"
         ]
       }
     ]

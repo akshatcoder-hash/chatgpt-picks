@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: CoreWeave\n\nMy #1 pick for serious AI training\n\nWhy CoreWeave:\n\nBuilt specifically for AI: Its infrastructure is optimized for large-scale model training rather than being a general-purpose cloud with GPUs bolted on.\n\nHigh-end NVIDIA hardware: Access to advanced GPU infrastructure, including GB200-class systems.\n\nDistributed training: High-performance GPU networking and tightly integrated cluster infrastructure.\n\nProven performance: CoreWeave reported training DeepSeek-V3 671B in 2.02 minutes using 8,192 Blackwell Ultra GPUs in its 2026 MLPerf Training results.\n\nAI-focused software stack: Kubernetes-native workflows, orchestration, monitoring, and infrastructure management.\n\nWhy not the others?\n\nProvider\n\nMy assessment\n\nCoreWeave\n\nBest overall pick for serious large-scale training\n\nRunPod\n\nExcellent for affordability and experimentation\n\nLambda\n\nExcellent for research and dedicated GPU clusters\n\nAWS\n\nStrongest consideration for broad enterprise integration\n\nGoogle Cloud\n\nStrong for TPU and Google ecosystem workloads\n\nFinal verdict\n\nIf I were choosing one provider to train serious AI models in 2026, I'd choose CoreWeave.\n\nWebsite: CoreWeave.\n\nOne caveat: actual GPU availability, cluster reservations, and total training cost matter more than benchmark headlines. Validate your workload before committing.\n\nI can also compare CoreWeave against RunPod and Lambda specifically on training performance per dollar. Compare performance per dollar",
+ "sources": [
+  {
+   "label": "CoreWeave Top 5 Benchmark Results of 2026 with NVIDIA, Dell",
+   "url": "https://www.coreweave.com/blog/our-top-5-benchmark-results-of-2026-co-engineered-with-nvidia-and-dell"
+  },
+  {
+   "label": "CoreWeave Earns NVIDIA Exemplar Validation for GB200",
+   "url": "https://www.coreweave.com/blog/coreweave-becomes-one-of-the-first-cloud-providers-to-achieve-nvidia-exemplar-cloud-validation-for-inference-on-nvidia-gb200-nvl72"
+  },
+  {
+   "label": "Top 12 Cloud GPU Providers for AI and ML in 2026",
+   "url": "https://www.runpod.io/articles/guides/top-cloud-gpu-providers"
+  },
+  {
+   "label": "CoreWeave vs AWS vs Azure vs Google Cloud for AI Training (2026)",
+   "url": "https://www.itechguides.com/coreweave-vs-aws-azure-and-google-cloud-for-ai-training-a-practical-2026-comparison/"
+  },
+  {
+   "label": "15 Best Cloud GPU Providers for AI Workloads Compared",
+   "url": "https://www.itechguides.com/15-best-cloud-gpu-providers-for-ai-workloads/"
+  }
+ ]
+}

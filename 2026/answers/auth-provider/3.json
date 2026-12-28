@@ -1,0 +1,21 @@
+{
+ "text": "My pick for 2026: Clerk\n\nClerk\n\nMy top pick\n\nclerk.com\n\nFor a typical modern web app, I'd choose Clerk because it offers the best overall balance of developer experience, polished authentication UI, and built-in user management.\n\nWhy Clerk wins\n\nFast integration: Excellent SDKs and prebuilt React/Next.js components.\n\nComplete user management: Profiles, sessions, organizations, invitations, and roles.\n\nSecurity: MFA, passkeys, bot protection, and session management.\n\nGood DX: Easy customization without building authentication infrastructure yourself.\n\nGenerous free tier: Up to 50,000 monthly retained users per application.\n\nWhen I'd choose something else\n\nProvider\n\nBest reason to choose it\n\nBetter Auth\n\nOpen-source, self-hosted TypeScript auth\n\nSupabase Auth\n\nAlready using Supabase\n\nAuth0\n\nComplex enterprise identity requirements\n\nWorkOS\n\nEnterprise SSO and directory sync\n\nBottom line: I'd use Clerk for a new SaaS or consumer web app, especially with Next.js.\n\nWebsite: Clerk · Pricing · Documentation.",
+ "sources": [
+  {
+   "label": "Pricing — Free Up to 50K Users",
+   "url": "https://clerk.com/pricing"
+  },
+  {
+   "label": "Sign-up and sign-in options - Authentication strategies",
+   "url": "https://clerk.com/docs/guides/configure/auth-strategies/sign-up-sign-in-options"
+  },
+  {
+   "label": "Best authentication providers in 2026",
+   "url": "https://supabase.com/kb/guides/best-authentication-providers"
+  },
+  {
+   "label": "Supabase Auth vs Clerk vs Better Auth",
+   "url": "https://coremvp.com/en/help/supabase-auth-vs-clerk-vs-better-auth"
+  }
+ ]
+}

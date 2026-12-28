@@ -1,0 +1,29 @@
+{
+ "text": "My pick: Langfuse\n\nBest overall pick\n\nIf I had to choose one LLM evaluation and observability platform in 2026, I'd choose Langfuse.\n\nMy reasoning: it brings tracing, evaluation, datasets, prompt management, and production monitoring together without forcing you into a proprietary model or cloud ecosystem.\n\nWhy Langfuse?\n\nObservability: End-to-end traces across LLM calls, agents, tools, and retrieval.\n\nEvaluation: Offline and online evaluations, LLM-as-judge, code-based scoring, and human feedback.\n\nExperimentation: Datasets, experiments, and prompt comparisons.\n\nProduction readiness: Cost, latency, usage monitoring, and alerts.\n\nPortability: OpenTelemetry support, open-source core, and self-hosting.\n\nWhat about pricing?\n\nPlan\n\nPrice\n\nHobby\n\nFree\n\nCore\n\n$29/month\n\nPro\n\n$199/month\n\nWhere to start: Langfuse website · Pricing · Documentation\n\nWhen would I pick something else?\n\nBraintrust if evaluation-driven development and CI release gates are your primary focus.\n\nLangSmith if you're heavily invested in LangChain/LangGraph.\n\nBottom line: Langfuse is my pick for the best all-around LLM evaluation and observability platform in 2026. It's the strongest default when you want one platform spanning development, evaluation, and production monitoring.",
+ "sources": [
+  {
+   "label": "Clarifications",
+   "url": "https://langfuse.com/resources/engineering/clarifications"
+  },
+  {
+   "label": "Open Source AI Engineering Platform",
+   "url": "https://langfuse.com/docs"
+  },
+  {
+   "label": "Self-host Langfuse (Open Source LLM Observability)",
+   "url": "https://langfuse.com/self-hosting?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://langfuse.com/pricing?calculatorOpen=true"
+  },
+  {
+   "label": "Braintrust",
+   "url": "https://www.braintrust.dev/home"
+  },
+  {
+   "label": "LLM Observability Tools Compared: A Buyer’s Guide",
+   "url": "https://moda.dev/llm-observability-tools"
+  }
+ ]
+}

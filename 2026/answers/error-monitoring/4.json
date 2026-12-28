@@ -1,0 +1,21 @@
+{
+ "text": "My #1 pick for 2026\n\nSentry\n\nI'd choose Sentry. It's the best all-around error monitoring tool for most software engineering teams in 2026.\n\nWhy Sentry?\n\nExcellent error tracking: Captures exceptions with detailed stack traces and debugging context.\n\nAutomatic grouping: Combines duplicate errors so developers can focus on actual problems.\n\nRelease tracking: Identifies which deployment introduced a regression.\n\nSession Replay: Shows what users did before encountering an error.\n\nPerformance monitoring: Connects errors to slow transactions and distributed traces.\n\nBroad support: Works across JavaScript, Python, React, Next.js, mobile, and many other platforms.\n\nThese capabilities make it particularly strong for modern web applications.\n\nPricing\n\nDeveloper: Free, 5,000 errors/month.\n\nTeam: Approximately $29/month.\n\nBusiness: Approximately $89/month.\n\nUsage beyond included allowances can cost extra.\n\nGet started: Sentry official website · Pricing\n\nMy verdict: If I were starting a new SaaS product today, Sentry would be my first choice. I wouldn't overthink it.",
+ "sources": [
+  {
+   "label": "8 Best Error Tracking Tools for Developers in 2026",
+   "url": "https://newrelic.com/blog/observability/error-tracking-tools"
+  },
+  {
+   "label": "Datadog vs. Sentry: a side-by-side comparison for 2026",
+   "url": "https://betterstack.com/community/comparisons/datadog-vs-sentry/"
+  },
+  {
+   "label": "Best error monitoring software in 2026: 8 tools compared",
+   "url": "https://lazydevsagency.com/blog/best-error-monitoring-tools"
+  },
+  {
+   "label": "PostHog vs Sentry in-depth tool comparison",
+   "url": "https://posthog.com/compare/posthog-vs-sentry"
+  }
+ ]
+}

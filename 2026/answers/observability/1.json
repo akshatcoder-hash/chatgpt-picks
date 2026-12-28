@@ -1,0 +1,21 @@
+{
+ "text": "My pick for 2026: Datadog\n\nBest overall observability platform\n\nIf I had to choose just one observability platform for 2026, I'd pick Datadog.\n\nIt offers the strongest all-around combination of:\n\nInfrastructure monitoring: hosts, containers, Kubernetes, cloud services.\n\nAPM: distributed tracing, service maps, dependency analysis.\n\nLogs: centralized collection, search, correlation, and analytics.\n\nReal-user monitoring: frontend performance and user experience.\n\nAI-assisted operations: anomaly detection, incident investigation, and root-cause analysis.\n\nUnified visibility: metrics, logs, traces, and events in one platform.\n\nThe biggest reason: Datadog has continued investing in AI-powered incident investigation and observability for AI agents, while maintaining broad infrastructure and application coverage. It was also named a 2026 Gartner Magic Quadrant Leader for the sixth consecutive year.\n\nThe caveat: Datadog can get expensive as telemetry volume and product usage grow.\n\nMy verdict: If I'm standardizing an engineering organization on one observability platform in 2026, I'm choosing Datadog.\n\nWebsite: Datadog.",
+ "sources": [
+  {
+   "label": "Datadog Named a Leader in the 2026 Gartner® Magic Quadrant™ For Observability Platforms For Sixth Consecutive Year",
+   "url": "https://investors.datadoghq.com/node/17376/pdf#page=1"
+  },
+  {
+   "label": "Observe any stack, app, or agent",
+   "url": "https://www.datadoghq.com/products/observability/"
+  },
+  {
+   "label": "Datadog vs. New Relic: a side-by-side comparison for 2026",
+   "url": "https://betterstack.com/community/comparisons/datadog-vs-newrelic/"
+  },
+  {
+   "label": "State of Play 2026: Observability and APM",
+   "url": "https://www.ciopages.com/state-of-play/observability-apm-platform/2026"
+  }
+ ]
+}

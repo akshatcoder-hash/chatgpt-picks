@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: Stripe\n\nStripe\n\nBest overall for startups\n\nPayments infrastructure · APIs · Billing · Global commerce\n\nstripe.com · API documentation\n\nIf I were launching a startup today and had to choose one payments API, I'd choose Stripe.\n\nThe reason: it gives you the best combination of developer experience, flexibility, ecosystem, and room to scale.\n\nYou can start with basic card payments and eventually support subscriptions, invoicing, marketplaces, international payments, and more without rebuilding your payment infrastructure.\n\nWhy Stripe wins\n\nDeveloper experience: Excellent documentation, SDKs, testing tools, webhooks, and APIs.\n\nFast launch: Stripe Checkout lets you accept payments without building your own checkout UI.\n\nSubscriptions: Stripe Billing supports recurring, usage-based, and tiered pricing.\n\nMarketplaces: Stripe Connect handles seller onboarding, payment splitting, and payouts.\n\nRoom to grow: Fraud prevention, invoicing, international payments, and in-person payments are available in the same ecosystem.\n\nWhat does it cost?\n\nFor standard US domestic card payments:\n\n2.9% + $0.30\n\nPer successful transaction\n\nAdditional fees can apply for international cards, currency conversion, subscriptions, and other services.\n\nWhen I wouldn't pick Stripe\n\nIf you're building global enterprise payment infrastructure with substantial volume, evaluate Adyen.\n\nIf you're building SaaS and want someone else to handle sales tax as merchant of record, evaluate Paddle.\n\nIf you're primarily selling in person, evaluate Square.\n\nFinal verdict\n\nChoose Stripe. Don't overengineer payments before you've validated your startup. Get the product launched, start collecting revenue, and negotiate processing economics when volume justifies it.\n\nUseful starting points:\n\nCreate a Stripe account\n\nIntegrate Stripe Checkout\n\nReview pricing\n\nMy recommendation could change if you're building a regulated financial product or a specialized marketplace, but for a typical early-stage startup, Stripe is my clear pick.",
+ "sources": [
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments?r=ecm-beposs"
+  },
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments/features"
+  },
+  {
+   "label": "Stripe Connect",
+   "url": "https://stripe.com/connect/platforms"
+  },
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments/pricing"
+  },
+  {
+   "label": "Stripe Pricing & Fees",
+   "url": "https://stripe.com/pricing"
+  }
+ ]
+}

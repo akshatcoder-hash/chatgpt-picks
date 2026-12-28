@@ -1,0 +1,21 @@
+{
+ "text": "My pick: Neon\n\nBest overall PostgreSQL hosting in 2026\n\nI'd choose Neon for a new PostgreSQL project in 2026.\n\nThe biggest reason: it gives you managed PostgreSQL with a serverless architecture, database branching, and a developer experience that makes building and deploying applications easier.\n\nWhy Neon wins\n\nServerless scaling: Automatically adjusts compute to demand.\n\nScale to zero: Stops compute charges while idle.\n\nDatabase branching: Create instant database copies for development, testing, and preview deployments.\n\nReal PostgreSQL: Supports standard PostgreSQL clients, ORMs, and extensions.\n\nUsage-based pricing: No fixed monthly minimum on paid plans.\n\nProduction features: Built-in connection pooling, read replicas, and high availability.\n\nWhen I'd choose something else\n\nSupabase if you want PostgreSQL plus authentication, APIs, storage, and realtime features in one package.\n\nAmazon RDS if you're deeply invested in AWS and need conventional infrastructure controls.\n\nGet started\n\nNeon — official website\n\nNeon pricing\n\nWhy Neon — technical overview\n\nFinal verdict: Neon is my pick for the best all-around PostgreSQL hosting service in 2026, particularly for new SaaS products, startups, and developer-led projects.",
+ "sources": [
+  {
+   "label": "Neon Pricing: 100 Free Projects and Monthly Backend Cost Examples",
+   "url": "https://neon.com/pricing?sid=e2721c01-c88c-41cb-ab32-f9cc3b832268"
+  },
+  {
+   "label": "Why Neon?",
+   "url": "https://neon.com/docs/get-started/why-neon?a=f5c31fc4-5cdf-41c8-9d7b-95336e050a25"
+  },
+  {
+   "label": "Neon plans",
+   "url": "https://neon.com/docs/introduction/plans?a=e2fbc6ef-d34c-4ec3-87a8-61192c8e3b1e"
+  },
+  {
+   "label": "Hosted Postgres",
+   "url": "https://supabase.com/solutions/hosted-postgres"
+  }
+ ]
+}

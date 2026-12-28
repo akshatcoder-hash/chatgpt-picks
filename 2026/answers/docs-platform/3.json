@@ -1,0 +1,29 @@
+{
+ "text": "Best developer documentation platform in 2026: Mintlify\n\nMy pick\n\nI'd choose Mintlify.\n\nIt offers the strongest overall combination of developer experience, modern documentation design, search, AI-powered assistance, and maintainability.\n\nFor a company building a developer-facing product, API, SDK, or platform, I'd make Mintlify my default choice.\n\nWhy Mintlify wins\n\nExcellent developer experience: Markdown/MDX, Git integration, and API playgrounds.\n\nBeautiful documentation: Polished layouts, navigation, code samples, and search out of the box.\n\nAI-native: MCP server support, llms.txt, AI assistance, and automated documentation maintenance.\n\nEngineering-friendly: Documentation can live alongside application code and evolve through Git workflows.\n\nFlexible: Custom React components, CSS, and JavaScript.\n\nThese capabilities are reflected in its feature set and pricing.\n\nWhy not the alternatives?\n\nPlatform\n\nWhere it has an edge\n\nGitBook\n\nVisual editing and cross-functional collaboration\n\nReadMe\n\nInteractive API portals\n\nFern\n\nAPI specifications and SDK generation\n\nDocusaurus\n\nFree, open-source customization\n\nFinal verdict\n\nMintlify\n\nMy overall winner for 2026.\n\nBest balance of developer experience, presentation, API documentation, and AI readiness.\n\nExplore Mintlify\n\nOne caveat: If your organization prioritizes non-engineers editing documentation visually, I'd reconsider GitBook.\n\nBut if I had to standardize on exactly one platform for a modern developer-facing software company, I'd pick Mintlify.",
+ "sources": [
+  {
+   "label": "Best Online Documentation Software in 2026",
+   "url": "https://www.mintlify.com/library/best-online-documentation-software"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://www.mintlify.com/pricing?sid=a3f85631-e8cd-4372-bb91-f02d1af10872"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://readme.com/pricing?sid=146bc78e-670c-4af7-abcc-ead32c640057"
+  },
+  {
+   "label": "GitBook pricing & plans",
+   "url": "https://www.gitbook.com/pricing"
+  },
+  {
+   "label": "8 best technical documentation software tools in 2026",
+   "url": "https://www.gitbook.com/blog/best-technical-documentation-tools"
+  },
+  {
+   "label": "11 Best Developer Documentation Tools in 2026, Compared",
+   "url": "https://documentation.ai/blog/developer-documentation-tools"
+  }
+ ]
+}

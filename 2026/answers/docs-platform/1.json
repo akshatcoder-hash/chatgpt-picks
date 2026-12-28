@@ -1,0 +1,25 @@
+{
+ "text": "Best developer documentation platform in 2026: Mintlify\n\nMintlify\n\nMy top pick\n\nBest overall for modern developer documentation\n\nOfficial website\n\nI'd pick Mintlify because it offers the strongest overall balance of:\n\nDeveloper experience: Beautiful, clean, fast documentation sites.\n\nAI readiness: AI-powered documentation workflows and support for AI-readable documentation.\n\nAPI documentation: Strong support for OpenAPI specifications.\n\nSearch and discovery: Excellent documentation navigation and search.\n\nCustomization: Flexible branding, components, and layouts.\n\nMaintenance: Git-based workflows that fit naturally into software development teams.\n\nWhy not the alternatives?\n\nPlatform\n\nWhere it wins\n\nReadMe\n\nInteractive API portals and API usage analytics\n\nGitBook\n\nCollaborative documentation across technical and nontechnical teams\n\nFern\n\nAPI documentation and SDK generation\n\nDocusaurus\n\nOpen-source, fully customizable documentation\n\nThese are strong alternatives, but Mintlify is the best all-around choice for a developer-first product.\n\nOne important consideration\n\nMintlify's free tier is generous, but its Pro plan is $450/month billed annually. I'd start on the free tier and upgrade only when you need its advanced AI features, analytics, and unlimited editors.\n\nMy verdict: If I were launching a developer-facing SaaS product today, Mintlify would be my first choice. It's where I'd invest in documentation infrastructure in 2026.",
+ "sources": [
+  {
+   "label": "Best docs-as-code platforms for API teams in 2026",
+   "url": "https://www.gitbook.com/blog/best-docs-as-code-platforms-api-teams"
+  },
+  {
+   "label": "Best API documentation tools (2026): 6 platforms compared",
+   "url": "https://www.adoptionstack.com/blog/best-api-documentation-tools"
+  },
+  {
+   "label": "11 Best Developer Documentation Tools in 2026, Compared",
+   "url": "https://documentation.ai/blog/developer-documentation-tools"
+  },
+  {
+   "label": "Mintlify vs ReadMe vs Fern: API Docs Platforms 2026",
+   "url": "https://apiscout.dev/guides/mintlify-vs-readme-vs-fern-api-docs-2026"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://www.mintlify.com/pricing?sid=a3f85631-e8cd-4372-bb91-f02d1af10872"
+  }
+ ]
+}

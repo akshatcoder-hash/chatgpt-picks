@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026\n\nDatadog\n\nI'd choose Datadog as the best overall observability platform in 2026.\n\nWhy:\n\nUnified observability: Metrics, logs, traces, infrastructure, APM, security, and user experience in one platform.\n\nExcellent integrations: More than 1,000 integrations across cloud providers, databases, containers, and development tools.\n\nFast root-cause analysis: Correlates logs, metrics, and traces to help engineers identify problems quickly.\n\nAI-powered operations: Bits AI helps investigate incidents and automate operational workflows.\n\nEnterprise maturity: Strong cloud-native, Kubernetes, distributed systems, and hybrid infrastructure support.\n\nDatadog is also among the Leaders in Gartner's 2026 Observability Platforms Magic Quadrant.\n\nThe biggest drawback\n\nCost. Datadog can become expensive as infrastructure, telemetry volume, and product adoption grow. Its per-host and usage-based pricing requires careful cost management.\n\nMy verdict\n\nIf I were standardizing observability across an engineering organization today, I'd standardize on Datadog.\n\nOfficial website: Datadog.\n\nI would choose Grafana instead if open-source flexibility and cost control were the primary priorities. But for the best all-around commercial platform, my single pick is Datadog.",
+ "sources": [
+  {
+   "label": "DDOG Investor Presentation Nov-26",
+   "url": "https://datadog.gcs-web.com/static-files/986ca4cd-9507-4c9d-b56f-4bae59d3dd47#page=13"
+  },
+  {
+   "label": "Observe any stack, app, or agent",
+   "url": "https://www.datadoghq.com/products/observability/"
+  },
+  {
+   "label": "Datadog Named a Leader in AIOps Platforms Research",
+   "url": "https://investors.datadoghq.com/node/17861/pdf#page=1"
+  },
+  {
+   "label": "https://www.datadoghq.com/pricing/",
+   "url": "https://www.datadoghq.com/pricing/"
+  },
+  {
+   "label": "Datadog vs. New Relic: a side-by-side comparison for 2026",
+   "url": "https://betterstack.com/community/comparisons/datadog-vs-newrelic/?format=markdown"
+  }
+ ]
+}

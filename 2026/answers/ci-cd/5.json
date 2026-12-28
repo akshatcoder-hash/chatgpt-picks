@@ -1,0 +1,17 @@
+{
+ "text": "GitHub Actions.\n\nIf I had to pick one CI/CD tool in 2026, it would be GitHub Actions.\n\nIt's the best all-around choice for most development teams because it combines CI, CD, automation, and deployment workflows in one platform without requiring a separate CI server.\n\nWhy GitHub Actions?\n\nNative GitHub integration: Workflows run directly from pull requests, commits, releases, and issues.\n\nHuge ecosystem: Thousands of reusable community actions.\n\nCross-platform: Linux, Windows, and macOS runners.\n\nFlexible deployment: Supports AWS, Azure, GCP, Kubernetes, Docker, and more.\n\nScalable: Supports hosted and self-hosted runners.\n\nStrong adoption: Leads organizational CI/CD usage in the 2026 JetBrains survey.\n\nMy verdict\n\nMy pick for 2026\n\nGitHub Actions — best overall CI/CD choice.\n\nThe main exception: if you're building a highly customized enterprise platform with extensive self-hosted infrastructure, I'd evaluate Buildkite or Jenkins.\n\nBut starting a new project today? I'd choose GitHub Actions without hesitation.",
+ "sources": [
+  {
+   "label": "Best CI/CD Tools in 2026: Survey Data, Features, And Pricing",
+   "url": "https://blog.jetbrains.com/teamcity/2026/03/best-ci-tools/"
+  },
+  {
+   "label": "Understanding GitHub Actions",
+   "url": "https://docs.github.com/en/actions/get-started/understand-github-actions"
+  },
+  {
+   "label": "GitHub-hosted runners",
+   "url": "https://docs.github.com/en/actions/concepts/runners/github-hosted-runners"
+  }
+ ]
+}

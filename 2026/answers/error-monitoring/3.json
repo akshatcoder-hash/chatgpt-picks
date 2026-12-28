@@ -1,0 +1,17 @@
+{
+ "text": "Sentry\n\nMy #1 pick for 2026\n\nBest overall error monitoring tool\n\nWhy Sentry?\n\nExcellent error tracking across frontend, backend, and mobile.\n\nAutomatically groups duplicate errors into actionable issues.\n\nDetailed stack traces, breadcrumbs, and source maps.\n\nRelease tracking to catch regressions after deployments.\n\nSession Replay to see what users experienced.\n\nAI-powered debugging through Seer.\n\nIt's also mature, widely adopted, and has extensive SDK support.\n\nPricing:\n\nFree: 5,000 errors/month.\n\nTeam: $29/month.\n\nBusiness: $89/month.\n\nMy verdict: If I were starting a new software project today and could choose only one error monitoring tool, I'd choose Sentry.\n\nWebsite: sentry.io",
+ "sources": [
+  {
+   "label": "8 Best Error Tracking Tools for Developers in 2026",
+   "url": "https://newrelic.com/blog/observability/error-tracking-tools"
+  },
+  {
+   "label": "5 Best Error Monitoring Tools: Plans and Prices Compared",
+   "url": "https://umberlake.com/guides/devops/best-error-monitoring-tools/"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://sentry.io/pricing/?sid=053415dd-db1f-4a9b-8900-5e697b27c23d"
+  }
+ ]
+}

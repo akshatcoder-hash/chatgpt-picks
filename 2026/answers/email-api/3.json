@@ -1,0 +1,25 @@
+{
+ "text": "My pick for 2026: Resend\n\nBest overall pick\n\nI'd choose Resend for a new product or SaaS application.\n\nWhy:\n\nExcellent developer experience: Clean REST API, straightforward SDKs, great documentation.\n\nReact Email integration: Build beautiful email templates using React components.\n\nGenerous pricing: 3,000 emails/month free; $20/month for 50,000 emails.\n\nModern features: Webhooks, inbound email, idempotency, scheduled sending.\n\nSimple integration: Particularly nice with Next.js, Node.js, TypeScript and modern web stacks.\n\nPricing: Resend pricing. Its free tier and developer accessibility are particularly competitive.\n\nWhy not the others?\n\nProvider\n\nMy take\n\nPostmark\n\nBetter if transactional deliverability and message diagnostics are your absolute priority.\n\nAmazon SES\n\nBetter if minimizing cost at massive scale is the priority.\n\nSendGrid\n\nStrong enterprise option, but less pleasant developer experience.\n\nMailgun\n\nGreat for advanced routing and EU data residency.\n\nFinal verdict\n\nI'd use Resend without much hesitation for:\n\nSaaS applications\n\nAuthentication emails\n\nPassword resets and OTPs\n\nPayment receipts\n\nNotifications\n\nOrder confirmations\n\nOne caveat: if your business depends on mission-critical transactional email (login codes, financial notifications, etc.), I'd seriously consider Postmark instead.\n\nBut if you make me pick exactly one: Resend.",
+ "sources": [
+  {
+   "label": "Pricing",
+   "url": "https://resend.com/pricing"
+  },
+  {
+   "label": "Transactional email API benchmark 2026: SendGrid, Resend, Postmark, Mailgun and more",
+   "url": "https://www.apibenchmarks.com/blog/transactional-email-api-benchmark-2026"
+  },
+  {
+   "label": "Resend vs SendGrid vs Postmark: pricing, free tiers and inbound email",
+   "url": "https://ack.now/blog/resend-vs-sendgrid/"
+  },
+  {
+   "label": "Best Transactional Email API Providers in 2026",
+   "url": "https://telnyx.com/resources/best-transactional-email-api"
+  },
+  {
+   "label": "10 Best Transactional Email Services in 2026 (Tested)",
+   "url": "https://www.flozic.ai/blog/top-transactional-email-services"
+  }
+ ]
+}

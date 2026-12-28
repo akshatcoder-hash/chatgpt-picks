@@ -1,0 +1,29 @@
+{
+ "text": "My pick: Braintrust\n\nBraintrust\n\nMy 2026 winner\n\nLLM evaluation + production observability\n\nOfficial website · Pricing\n\nWhy Braintrust wins: It connects the entire quality lifecycle:\n\nTracing: Monitor production LLM calls, agent steps, tool calls, latency, and cost.\n\nEvaluation: Run automated, human, and LLM-as-a-judge evaluations.\n\nExperiments: Compare prompts, models, and versions against consistent datasets.\n\nRegression testing: Catch quality regressions before deployment.\n\nProduction feedback: Turn real-world failures into new evaluation datasets.\n\nContinuous monitoring: Score production traffic and identify emerging problems.\n\nIts biggest advantage is that evaluation isn't an afterthought bolted onto observability. The two workflows are connected.\n\nWhy not the alternatives?\n\nTool\n\nWhy I'd choose it instead\n\nLangfuse\n\nBest if open-source and self-hosting are priorities.\n\nLangSmith\n\nBest if you're heavily invested in LangChain/LangGraph.\n\nArize Phoenix\n\nStrong for open-source tracing and evaluation.\n\nDatadog\n\nBest if you want LLM monitoring integrated into existing enterprise observability.\n\nBottom line\n\nIf I were starting an AI product today and wanted one platform for evaluating, debugging, and monitoring LLM applications and agents, I'd choose Braintrust.\n\nOne caveat: if self-hosting and infrastructure control are non-negotiable, I'd choose Langfuse instead.\n\nMy recommendation: Start with Braintrust's free tier, build your evaluation datasets, and test it against real production traces before committing to a paid plan.",
+ "sources": [
+  {
+   "label": "Braintrust docs",
+   "url": "https://docs.braintrust.dev/"
+  },
+  {
+   "label": "Top LLM Observability and Evaluation Platforms in 2026: Langfuse, LangSmith, Braintrust, Arize, and More Compared",
+   "url": "https://www.marktechpost.com/2026/08/09/top-llm-observability-and-evaluation-platforms-in-2026-langfuse-langsmith-braintrust-arize-and-more-compared/"
+  },
+  {
+   "label": "Best LLM Observability & Monitoring Tools (2026 Ranked)",
+   "url": "https://vdf.ai/blog/llm-observability-tools/"
+  },
+  {
+   "label": "LLM observability tools: Langfuse vs LangSmith vs Braintrust",
+   "url": "https://9io.ai/blog/llm-observability-tools-compared"
+  },
+  {
+   "label": "Braintrust vs LangSmith vs Langfuse (and MLflow) for Agent Observability",
+   "url": "https://mlflow.org/articles/braintrust-vs-langsmith-vs-langfuse-agent-observability/"
+  },
+  {
+   "label": "Braintrust vs LangSmith (and Langfuse) for Agent Evals: Offline, Online, and Datadog",
+   "url": "https://www.thomaskalnik.com/posts/agent-evals-online-offline-braintrust-langsmith-datadog"
+  }
+ ]
+}

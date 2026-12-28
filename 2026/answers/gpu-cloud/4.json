@@ -1,0 +1,13 @@
+{
+ "text": "My pick for 2026: CoreWeave\n\nBest overall for serious AI training\n\nI'd choose CoreWeave if I were building an AI company and needed cloud infrastructure for training models at scale.\n\nWhy CoreWeave?\n\nBuilt specifically for AI: Unlike traditional hyperscalers, its infrastructure is designed around GPU-intensive workloads.\n\nHigh-performance networking: NVIDIA InfiniBand and Spectrum-X networking support distributed multi-GPU training.\n\nLatest hardware: Access to NVIDIA Blackwell and Hopper GPU architectures.\n\nTraining-oriented infrastructure: Kubernetes, Slurm, high-throughput storage, and cluster management.\n\nEnterprise scalability: Designed for large, multi-node training workloads.\n\nIts published pricing includes:\n\n8× H100 HGX: $64.56/hour.\n\n8× H200 HGX: $65.12/hour.\n\nGB200 NVL72: $55.08/hour.\n\nThese are listed on its official pricing page.\n\nWhere to start\n\nCoreWeave official website\n\nCoreWeave GPU pricing\n\nMy verdict\n\nIf I had to pick just one cloud GPU provider for AI model training in 2026, I'd pick CoreWeave.\n\nOne qualification: If you're primarily training smaller models, experimenting, or optimizing for minimum cost, RunPod or Lambda may make more economic sense.\n\nBut for serious, large-scale AI training, CoreWeave is my pick.",
+ "sources": [
+  {
+   "label": "CoreWeave Cloud Pricing",
+   "url": "https://coreweave.com/pricing"
+  },
+  {
+   "label": "CoreWeave Cloud Platform",
+   "url": "https://coreweave.com/platform"
+  }
+ ]
+}

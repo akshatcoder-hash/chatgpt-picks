@@ -1,0 +1,13 @@
+{
+ "text": "My pick: Neon\n\nNeon\n\nMy top pick for 2026\n\nBest overall for modern application development\n\nVisit Neon · Pricing\n\nHere's why I'd choose it:\n\nReal PostgreSQL: Standard Postgres, compatible with the existing ecosystem.\n\nBranching: Create isolated database branches for development, testing, and preview environments.\n\nAutoscaling: Compute scales with demand and can scale to zero when idle.\n\nDeveloper experience: Excellent workflow for modern application development.\n\nCost efficiency: Usage-based pricing rather than paying for a large database instance that sits idle.\n\nIts architecture separates storage and compute, which is particularly useful for variable workloads.\n\nWhen I'd choose something else\n\nSupabase if you also want authentication, storage, realtime, and APIs.\n\nAWS RDS if you're already deeply invested in AWS and need its infrastructure integration.\n\nCrunchy Bridge if you need specialized PostgreSQL extensions or more traditional database operations.\n\nBottom line: For a new SaaS, startup, or modern web application in 2026, I'd start with Neon. It's the best balance of PostgreSQL, developer experience, flexibility, and operational simplicity.\n\nOne caveat: for a mission-critical production database, validate high availability, recovery windows, connection behavior, and performance under your actual workload before committing.",
+ "sources": [
+  {
+   "label": "How to choose the right managed Postgres provider in 2026 | Engineering",
+   "url": "https://clickhouse.com/resources/engineering/choose-managed-postgresql-provider"
+  },
+  {
+   "label": "Managed PostgreSQL services in 2026: Supabase vs Neon vs Amazon RDS for PostgreSQL vs Azure Database for PostgreSQL vs Crunchy Bridge",
+   "url": "https://rivalivo.com/blog/managed-postgresql-services-supabase-neon-amazon-rds-azure-database-crunchy-bridge"
+  }
+ ]
+}

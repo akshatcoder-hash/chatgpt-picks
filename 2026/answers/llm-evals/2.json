@@ -1,0 +1,25 @@
+{
+ "text": "My pick: Braintrust\n\nBest overall pick for 2026\n\nIf I had to choose one LLM evaluation and observability platform for a production AI team in 2026, I'd choose Braintrust.\n\nMy deciding factor: evaluation is more important than simply collecting traces. Braintrust puts experimentation, dataset management, scoring, regression testing, and production observability into one workflow.\n\nWhy Braintrust?\n\nEvaluation-first workflow: Build datasets, run experiments, compare models, and measure quality systematically.\n\nProduction observability: Inspect full traces, tool calls, latency, token usage, costs, and errors.\n\nContinuous improvement: Convert real production failures into evaluation datasets.\n\nFlexible scoring: Combine LLM-as-judge, deterministic code-based scoring, and human review.\n\nRegression prevention: Run evaluations before shipping and monitor quality after deployment.\n\nBraintrust's documentation describes this exact feedback loop: trace → identify failure → create eval → verify fix → monitor production.\n\nWhy not the alternatives?\n\nPlatform\n\nWhere it stands out\n\nBraintrust\n\nBest overall eval-centered workflow\n\nLangSmith\n\nExcellent agent tracing, debugging, and evaluation\n\nLangfuse\n\nExcellent open-source and self-hosting option\n\nArize Phoenix\n\nStrong experimentation and observability\n\nA useful independent comparison also highlights these different strengths.\n\nGet started\n\nBraintrust platform\n\nDocumentation\n\nPricing\n\nMy verdict: Choose Braintrust. I would standardize on it rather than assemble separate evaluation and observability products.\n\nThe one exception: if your organization already has a substantial LangChain/LangGraph agent infrastructure, I'd seriously consider LangSmith instead.",
+ "sources": [
+  {
+   "label": "Braintrust docs",
+   "url": "https://docs.braintrust.dev/"
+  },
+  {
+   "label": "What is LLM observability? (Tracing, evals, and monitoring explained) - Articles",
+   "url": "https://www.braintrust.dev/articles/llm-observability-guide"
+  },
+  {
+   "label": "Braintrust",
+   "url": "https://marketplace.microsoft.com/en-us/product/braintrustdev.b591885a-f8cd-49c4-9f66-fb81342dbcec?tab=Overview"
+  },
+  {
+   "label": "9 Best LLM Observability Tools for Production AI Agents",
+   "url": "https://www.langchain.com/resources/llm-observability-tools"
+  },
+  {
+   "label": "LangSmith: AI Agent & LLM Model Evaluation Platform",
+   "url": "https://www.langchain.com/langsmith/evaluation"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "text": "My pick for 2026: Linear\n\nBest overall pick\n\nI'd choose Linear over Jira, Asana, ClickUp, and the other alternatives for a modern software development team.\n\nHere's why:\n\nDeveloper-first workflow: Issues, bugs, feature requests, projects, and roadmaps are designed around how engineering teams actually work.\n\nSpeed: The interface is exceptionally clean, responsive, and keyboard-friendly. Less time managing the project tool, more time building software.\n\nSprint management: Cycles provide lightweight sprint planning without excessive Scrum administration.\n\nGitHub integration: Connect issues to branches and pull requests, keeping project status connected to actual development.\n\nAI capabilities: Built-in AI and coding-agent workflows help with triage, planning, and execution.\n\nG2's December 2026 data gives Linear a 4.6/5 rating. Recent reviews particularly praise its speed, usability, and engineering workflow.\n\nPricing\n\nPlan\n\nPrice per user/month\n\nFree\n\n$0\n\nBasic\n\n$10\n\nBusiness\n\n$16\n\nEnterprise\n\nCustom\n\nPaid prices are billed annually.\n\nSee Linear's website and official pricing.\n\nWhen I wouldn't choose Linear\n\nIf you're running a large enterprise with complicated approval processes, extensive custom workflows, regulatory requirements, and cross-department dependencies, I'd choose Jira instead.\n\nLinear sacrifices some customization and advanced reporting for simplicity and speed.\n\nMy verdict: For a software team building and shipping products in 2026, Linear is the best single choice. I'd start there unless you have enterprise-level workflow requirements.",
+ "sources": [
+  {
+   "label": "Best Project Management Software: User Reviews from December 2026",
+   "url": "https://www.g2.com/categories/project-management?exec=1ba4560"
+  },
+  {
+   "label": "Linear Reviews December 2026: Details, Pricing, & Features",
+   "url": "https://www.g2.com/products/linear/reviews"
+  },
+  {
+   "label": "10 best agile project management software tools, compared [2026]",
+   "url": "https://asana.com/resources/best-agile-project-management-software"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://linear.app/pricing?sid=e5156821-2ddc-49f1-9390-b07e0cd0709d"
+  },
+  {
+   "label": "Linear Reviews from Real Users",
+   "url": "https://www.trustradius.com/products/linear-app/reviews"
+  },
+  {
+   "label": "Best Engineering Project Management Software: Jira vs. Linear and Azure Boards",
+   "url": "https://www.itechguides.com/best-engineering-project-management-software-jira-linear-and-azure-boards-compared/"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "text": "Best vector database in 2026: Qdrant\n\nQdrant\n\nMy pick\n\nBest overall choice for most production AI applications\n\nOfficial website\n\nIf I had to choose just one vector database in 2026, I'd choose Qdrant.\n\nWhy:\n\nExcellent performance: Built specifically for vector search, with efficient indexing and filtering.\n\nStrong filtering: Payload filtering makes combining semantic similarity with structured business logic particularly effective.\n\nProduction-ready: Supports distributed deployments, replication, and scaling.\n\nOpen source: You can self-host and retain control over infrastructure.\n\nDeveloper-friendly: Good APIs and integrations with popular AI frameworks.\n\nHybrid search: Supports combining vector similarity and keyword-based retrieval.\n\nThe most compelling technical evidence is an independent 2026 evaluation that found Qdrant had the lowest median latency among the full vector database systems tested.\n\nWhen I'd choose something else:\n\nPinecone — if fully managed infrastructure is your overriding priority.\n\nWeaviate — if built-in hybrid search and retrieval flexibility are your priority.\n\npgvector — if you're already deeply invested in PostgreSQL.\n\nBottom line: Start with Qdrant. It's the best balance of performance, filtering, flexibility, open-source freedom, and production readiness.\n\nRead Qdrant documentation · GitHub repository",
+ "sources": [
+  {
+   "label": "A Comprehensive Empirical Evaluation of Vector Database Systems for Approximate Nearest Neighbor Search: Performance, Quality, and Resource Trade-offs",
+   "url": "https://arxiv.org/abs/2608.12812"
+  },
+  {
+   "label": "Best Vector Databases 2026: Compared & Tested",
+   "url": "https://metarix.io/vector-database"
+  }
+ ]
+}

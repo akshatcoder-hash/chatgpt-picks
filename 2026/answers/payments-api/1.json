@@ -1,0 +1,21 @@
+{
+ "text": "My pick: Stripe\n\nFor most startups in 2026, I'd choose Stripe.\n\nIt's the best overall default because it gives a startup a strong combination of developer experience, payment capabilities, scalability, and ecosystem maturity.\n\nI would choose Stripe over a cheaper or more narrowly focused provider unless the business has unusual payment requirements.\n\nWhy Stripe wins\n\nDeveloper experience: Excellent documentation, SDKs, webhooks, test mode, and APIs.\n\nFast launch: Hosted Checkout means you can accept payments without building your own payment infrastructure.\n\nSaaS-ready: Subscriptions, trials, metered billing, and recurring payments.\n\nScales with the business: Stripe Connect supports marketplaces, seller onboarding, and payouts.\n\nGlobal reach: Broad international payment-method and currency support.\n\nWhat about pricing?\n\nFor US domestic card transactions, standard online pricing is:\n\n2.9% + $0.30\n\nPer successful domestic card transaction\n\nAdditional products and payment methods can cost extra.\n\nSource: Stripe pricing\n\nWhen I'd reconsider\n\nHigh transaction volume where negotiated interchange-plus pricing could save significantly.\n\nPrimarily in-person retail: consider Square.\n\nLarge enterprise, global omnichannel operations: consider Adyen.\n\nMy recommendation\n\nStart with Stripe Checkout and Payment Intents. Add Stripe Billing if you have subscriptions and Connect if you're building a marketplace.\n\nDon't overengineer payments before you have meaningful transaction volume.\n\nBottom line: Stripe is my one pick for a startup in 2026.\n\nGet started: Stripe · API documentation · Pricing.",
+ "sources": [
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments"
+  },
+  {
+   "label": "Stripe Connect",
+   "url": "https://stripe.com/connect/platforms"
+  },
+  {
+   "label": "Pricing & Fees",
+   "url": "https://stripe.com/pricing?locale=en-US"
+  },
+  {
+   "label": "Stripe Payments",
+   "url": "https://stripe.com/payments?r=ecm-beposs"
+  }
+ ]
+}

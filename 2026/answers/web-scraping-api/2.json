@@ -1,0 +1,25 @@
+{
+ "text": "Best web scraping API in 2026: Firecrawl\n\nFirecrawl\n\nMy top pick\n\nBest overall for developers and AI applications\n\nVisit Firecrawl\n\nWhy I'd choose it:\n\nEasy integration: Simple API that returns clean Markdown or structured JSON.\n\nJavaScript rendering: Handles modern JavaScript-heavy websites.\n\nFull-site crawling: Discover and scrape entire websites.\n\nAI-friendly: Particularly good for RAG pipelines, LLMs, and AI agents.\n\nMultiple capabilities: Scraping, crawling, search, URL mapping, and browser interaction.\n\nOpen source: Offers a self-hosting option.\n\nPricing\n\nFree: 1,000 credits/month.\n\nHobby: $19/month billed monthly.\n\nStandard: $99/month billed monthly.\n\nBasic scraping costs one credit per page.\n\nMy verdict\n\nIf I were starting a new scraping project today, I'd use Firecrawl. It offers an excellent balance of developer experience, functionality, and AI readiness.\n\nThe exception: if you're building massive enterprise scraping infrastructure where anti-bot resistance is the primary concern, I'd evaluate Oxylabs instead.\n\nI can also compare Firecrawl vs Bright Data vs Oxylabs for reliability, anti-bot bypass, speed, and cost.",
+ "sources": [
+  {
+   "label": "Web Crawler API: Crawl Any Website to Markdown",
+   "url": "https://www.firecrawl.dev/crawl"
+  },
+  {
+   "label": "Introduction",
+   "url": "https://firecrawl.mintlify.app/api-reference/v2-introduction"
+  },
+  {
+   "label": "Crawl",
+   "url": "https://firecrawl.mintlify.app/features/crawl"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://www.firecrawl.dev/pricing?refer=similarlabs_ai-data_apify-alternatives"
+  },
+  {
+   "label": "Pricing",
+   "url": "https://www.firecrawl.dev/pricing"
+  }
+ ]
+}
