@@ -31,12 +31,12 @@ home = ["---", 'title: "Best of 2026, according to ChatGPT"', f'description: "{l
 if split:
     home += ["## No clear winner", "", "| Category | What it picked |", "| --- | --- |",
              *[f'| [{c["what"]}](/2026/{c["slug"]}) | {", ".join(f"{p or "no single pick"} ({k})" for p, k in collections.Counter(c["picks"]).most_common())} |' for c in split], ""]
-home += ["## How this was done", "", json.loads((ROOT / "2026" / "method.json").read_text())["method"], ""]
+home += ["## How this was done", "", json.loads((ROOT / "2026" / "method.json").read_text())["method"], "", "Every category page also has a screenshot of the same question asked again on December 30, 2026, logged out. ChatGPT does not always give the same pick twice, which is why each question was asked five times.", ""]
 (ROOT / "docs" / "best-of-2026.mdx").write_text("\n".join(home))
 
 for c in cats:
     name, n = result(c)
-    page = ["---", f'title: "Best {c["what"]} of 2026"', f'description: "ChatGPT picked {name} in {n} of {runs} answers."', "---", "", f'**Question:** {c["question"]}', "", "<AccordionGroup>"]
+    page = ["---", f'title: "Best {c["what"]} of 2026"', f'description: "ChatGPT picked {name} in {n} of {runs} answers."', "---", "", f'**Question:** {c["question"]}', "", "**Asked again on December 30, 2026, logged out:**", "", f'![ChatGPT answer for {c["what"]}](/images/2026/{c["slug"]}.png)', "", "<AccordionGroup>"]
     for i, pick in enumerate(c["picks"], 1):
         a = json.loads((ROOT / "2026" / "answers" / c["slug"] / f"{i}.json").read_text())
         page += [f'<Accordion title="Answer {i}: {pick or "no single pick"}">', "", esc(a["text"].strip()), ""]
